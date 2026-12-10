@@ -16,6 +16,7 @@ import {
   REST,
   Routes,
   WebhookClient,
+  EmbedBuilder,
   type ChatInputCommandInteraction,
   type TextChannel,
 } from "discord.js";
@@ -195,6 +196,10 @@ const commands = [
     options: [{ name: "blade", description: "Es. Wizard Rod", type: ApplicationCommandOptionType.String, required: true, autocomplete: true }, sourceOption, windowOption],
   },
   {
+    name: "aiuto",
+    description: "Mostra tutti i comandi di Mecha Analyst",
+  },
+  {
     name: "meta-aggiorna",
     description: "(Staff) Ricostruisce lo snapshot; con pubblica=True invia il post settimanale",
     default_member_permissions: PermissionFlagsBits.ManageMessages.toString(),
@@ -203,7 +208,36 @@ const commands = [
   },
 ];
 
+function helpEmbed(isStaff: boolean): EmbedBuilder {
+  const u = agg.wboUsage;
+  const source = u
+    ? `Classifica **WBO Leagues** aggiornata al ${u.latest.capturedOn.slice(8, 10)}/${u.latest.capturedOn.slice(5, 7)} (${u.latest.totals.usages} presenze a podio di sempre).`
+    : "Tornei caricati dallo staff.";
+  const e = new EmbedBuilder()
+    .setColor(0xe67e22)
+    .setTitle("🌀 Mecha Analyst · comandi")
+    .setDescription(`Il bot che segue il meta competitivo di Beyblade X.\n${source}`)
+    .addFields(
+      { name: "/meta", value: "Le combo più presenti sul podio.\nOpzioni: `fonte` (classifica WBO o tornei caricati), `finestra` 30/60/90 giorni, `solo_ranked`, `giocatori_min` (le ultime tre valgono per i tornei caricati)." },
+      { name: "/parti `tipo`", value: "Le singole parti più presenti: blade, ratchet, bit e parti CX (lock chip, main/over/assist blade).\nOpzioni: `fonte`, `finestra`." },
+      { name: "/combo `blade`", value: "Tutte le configurazioni di una blade arrivate sul podio. Mentre scrivi ti suggerisce i nomi.\nOpzioni: `fonte`, `finestra`." },
+      { name: "/aiuto", value: "Questo messaggio." },
+    );
+  if (isStaff) {
+    e.addFields({ name: "/meta-aggiorna `pubblica` (staff)", value: "Ricostruisce i dati. Senza opzioni mostra l'anteprima del post del lunedì solo a te; con `pubblica: True` lo invia subito in #meta-beyblade-x." });
+  }
+  e.addFields({
+    name: "📅 Ogni lunedì alle 19:37",
+    value: "Mecha Analyst pubblica in #meta-beyblade-x il meta della settimana: top combo, le più salite e le parti più usate, con un thread per parlarne.",
+  });
+  return e.setFooter({ text: "Contiamo le presenze a podio (1°–3°), non il win-rate: vediamo solo chi arriva a podio." });
+}
+
 async function handle(i: ChatInputCommandInteraction) {
+  if (i.commandName === "aiuto") {
+    const isStaff = i.memberPermissions?.has(PermissionFlagsBits.ManageMessages) ?? false;
+    return i.reply({ embeds: [helpEmbed(isStaff)], ephemeral: true });
+  }
   const window = i.options.getInteger("finestra") ?? (i.commandName === "combo" ? 90 : 30);
   const useWbo = Boolean(agg.wboUsage) && (i.options.getString("fonte") ?? "wbo") === "wbo";
   if (useWbo && agg.wboUsage) {
