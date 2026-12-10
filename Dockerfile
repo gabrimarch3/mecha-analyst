@@ -2,6 +2,7 @@
 FROM node:22-slim
 
 ENV NODE_ENV=production \
+    MECHA_RUNTIME=container \
     TZ=Europe/Rome
 
 WORKDIR /app

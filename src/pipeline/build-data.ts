@@ -15,6 +15,7 @@ import {
 } from "../schema/types";
 import { buildAggregates } from "./aggregate";
 import { Catalog } from "./catalog";
+import { readStoredPosts } from "../ingest/wbo-thread-core";
 import { ingestDir, listRawFiles } from "./ingest";
 import { SCORING_FORMULA } from "./scoring";
 
@@ -51,6 +52,7 @@ export const METHODOLOGY = [
   "Una presenza = un giocatore a podio (entry). In un deck 3on3 ogni combo conta una volta per giocatore, anche se dichiarata per più fasi; i giocatori, le combo e i tornei sono contati separatamente (tournamentId, entryId, combo).",
   `Punteggio pesato: ${SCORING_FORMULA}. I tornei più grandi pesano di più.`,
   "Le finestre (30/60/90 giorni) terminano alla data dello snapshot; il delta confronta con la finestra precedente di pari durata.",
+  "Per i tornei presi dal megathread WBO il numero di giocatori, se non scritto nel post, è sconosciuto (0): pesano il minimo e sono esclusi dai filtri \"giocatori minimi\". Lo stadio non è indicato.",
   "Le righe che non riusciamo a interpretare con certezza non vengono indovinate: finiscono in data/review/unmatched.json e vanno risolte aggiungendo alias in data/catalog/aliases.json.",
 ];
 
@@ -67,7 +69,8 @@ export function buildData(opts: BuildOptions = {}): BuildResult {
 
   let sourceDir = rawDir;
   let demo = false;
-  if (listRawFiles(rawDir).length === 0) {
+  const hasThread = readStoredPosts(join(rawDir, "wbo-thread")).length > 0;
+  if (listRawFiles(rawDir).length === 0 && !hasThread) {
     sourceDir = fixturesDir;
     demo = true;
     log(`⚠️  ${rawDir} è vuota: uso i DATI DI ESEMPIO in ${fixturesDir} (snapshot marcato demo, il bot non lo pubblica).`);
@@ -92,7 +95,7 @@ export function buildData(opts: BuildOptions = {}): BuildResult {
     demo,
     rawDir: sourceDir,
     generatedAt,
-    rawFiles: ing.rawFiles,
+    rawFiles: ing.wboPosts ? [...ing.rawFiles, `wbo-thread/ (${ing.wboPosts} post)`] : ing.rawFiles,
     tournamentsIncluded: dataset.tournaments.map((t) => {
       const es = dataset.entries.filter((e) => e.tournamentId === t.tournamentId);
       return { tournamentId: t.tournamentId, name: t.name, date: t.date, entries: es.length, combos: es.reduce((n, e) => n + e.combos.length, 0), sourceUrl: t.sourceUrl };

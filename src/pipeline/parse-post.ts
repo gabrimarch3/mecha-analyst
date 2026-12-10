@@ -245,7 +245,7 @@ function cleanPlayer(raw: string): string | null {
   return s;
 }
 
-/** Parser di un intero file .txt. */
+/** Parser di un intero file .txt (metadati + corpo). */
 export function parsePost(catalog: Catalog, text: string, source: string): ParseResult {
   const fm = parseFrontMatter(text);
   if (!fm) {
@@ -255,8 +255,11 @@ export function parsePost(catalog: Catalog, text: string, source: string): Parse
   if ("error" in v) {
     return { tournament: null, entries: [], unmatched: [{ tournamentId: fm.meta.tournamentId ?? null, entryId: null, raw: JSON.stringify(fm.meta), reason: "invalid_tournament", detail: v.error, source }] };
   }
-  const t = v.tournament;
-  const body = fm.body;
+  return parseBody(catalog, v.tournament, fm.body, source);
+}
+
+/** Estrae entry e scarti dal testo di un post, dato il torneo a cui appartiene. */
+export function parseBody(catalog: Catalog, t: Tournament, body: string, source: string): ParseResult {
   const marks = findPlacements(body);
   const { found, errors } = extractBuilds(catalog, body);
   const unmatched: UnmatchedRecord[] = [];

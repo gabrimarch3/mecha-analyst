@@ -10,14 +10,14 @@
   "scripts": {
     "build:data": "tsx src/pipeline/cli.ts build",
     "review:apply": "tsx src/pipeline/cli.ts review",
-    "ingest:wbo-usage": "tsx src/ingest/wbo-usage.ts",
     "bot": "tsx src/bot/index.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "catalog:images": "tsx src/catalog/sync-images.ts"
+    "catalog:images": "tsx src/catalog/sync-images.ts",
+    "ingest:wbo-thread": "tsx src/ingest/wbo-thread.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

@@ -29,10 +29,28 @@ data/catalog/aliases.json                                        └──► we
 | `npm run build:data` | Genera lo snapshot in `data/out/` (`-- --as-of 2026-12-10` per una data precisa) |
 | `npm run review:apply` | Rilegge gli alias, riprocessa e mostra cosa è stato risolto |
 | `npm run catalog:images -- --dir <clone>` | Aggiorna il manifest delle immagini delle parti |
-| `npm run ingest:wbo-usage` | Facoltativo: salva le ultime pagine del thread WBO in `data/raw-wbo/` (cache 7 giorni, 5 s tra le richieste; se il sito blocca le richieste automatiche si ferma) |
+| `npm run ingest:wbo-thread` | **Solo in locale.** Scarica i post nuovi del megathread WBO (Discourse, topic 14286) in `data/raw/wbo-thread/` — vedi sotto |
 | `npm test` | Test Vitest |
 | `npm run build` | Build della pagina web Next.js |
 | `npm run bot` | Avvia il bot Discord |
+
+## Megathread WBO (solo in locale)
+
+```bash
+npm run ingest:wbo-thread -- --dry-run            # quanti post mancano e quante chiamate servirebbero
+npm run ingest:wbo-thread                          # primo run: ultimi 90 giorni; poi solo i post nuovi
+npm run ingest:wbo-thread -- --since-days 30 --max-requests 10
+npm run ingest:wbo-thread -- --from-file ~/Downloads/14286.json   # JSON salvato dal browser
+```
+
+- Legge `/t/14286.json` e `/t/14286/posts.json?post_ids[]=…` (20 ID per chiamata), una richiesta alla volta,
+  1,5–2 s tra le richieste, User-Agent `bbx-meta-local-ingest/0.1`, massimo 25 richieste per esecuzione.
+- Salva i post in `data/raw/wbo-thread/posts-AAAA-MM.jsonl` (solo in coda, senza duplicati) e lo stato in `state.json`.
+- **403** → si ferma subito: il sito non accetta la richiesta (IP da datacenter o protezione). Apri
+  `https://worldbeyblade.org/t/14286.json` nel browser, salvalo e usa `--from-file`. Niente browser automatici o trucchi.
+- **429** → aspetta una volta quanto chiesto da `Retry-After`; se capita ancora salva quello che ha ed esce.
+- Si rifiuta di girare in CI o nel container di Dokploy. `build:data` legge i JSONL senza rete:
+  committa `data/raw/wbo-thread/` e il deploy aggiorna il bot.
 
 ## Immagini delle parti
 
