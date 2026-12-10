@@ -1,0 +1,10 @@
+services:
+  mecha-analyst:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - mecha-analyst-data:/data
+
+volumes:
+  mecha-analyst-data:
