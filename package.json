@@ -1,0 +1,39 @@
+{
+  "name": "mecha-analyst",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Tracker del meta competitivo di Beyblade X (presenze a podio) + bot Discord Mecha Roster",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:data": "tsx src/pipeline/cli.ts build",
+    "review:apply": "tsx src/pipeline/cli.ts review",
+    "ingest:wbo-usage": "tsx src/ingest/wbo-usage.ts",
+    "bot": "tsx src/bot/index.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "discord.js": "^14.16.3",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

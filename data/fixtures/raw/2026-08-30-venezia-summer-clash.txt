@@ -1,0 +1,13 @@
+---
+tournamentId: 2026-08-30-venezia-summer-clash
+name: Venezia Summer Clash (ESEMPIO)
+date: 2026-08-30
+ranked: true
+stadium: Xtreme Stadium
+playerCount: 16
+format: 3on3
+sourceUrl: https://example.org/esempio/venezia-summer-clash
+---
+1st Place: Marco  PhoenixWing 1-60R  WizardRod 9-60B  CobaltDragoon 5-60E
+2nd Place: Elena  DranBuster 1-60LR  SilverWolf 2-55FB  WizardRod 1-60H
+3rd Place: Teo    ImpactDrake 7-60LR  HellsChain 9-60B  SharkScale 1-70LR

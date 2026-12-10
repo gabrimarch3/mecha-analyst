@@ -1,16 +1,16 @@
-FROM python:3.12-slim
+# Bot Discord Mecha Roster / Mecha Analyst (TypeScript)
+FROM node:22-slim
 
-ENV PYTHONUNBUFFERED=1 \
-    PIP_NO_CACHE_DIR=1 \
+ENV NODE_ENV=production \
     TZ=Europe/Rome
 
 WORKDIR /app
-COPY requirements.txt .
-RUN pip install -r requirements.txt
+COPY package.json package-lock.json ./
+RUN npm ci --include=dev --no-audit --no-fund
 
-COPY mecha_analyst ./mecha_analyst
+COPY . .
 
-# Il database vive qui: montalo come volume per non perdere lo storico ai riavvii
+# Snapshot e stato del bot vivono qui (volume su Dokploy)
 VOLUME ["/data"]
 
-CMD ["python", "-m", "mecha_analyst.bot"]
+CMD ["npx", "tsx", "src/bot/index.ts"]

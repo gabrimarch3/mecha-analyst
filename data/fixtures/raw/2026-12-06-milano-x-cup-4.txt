@@ -1,0 +1,17 @@
+---
+tournamentId: 2026-12-06-milano-x-cup-4
+name: Milano X Cup #4 (ESEMPIO)
+date: 2026-12-06
+ranked: true
+stadium: Xtreme Stadium
+playerCount: 32
+format: 3on3
+sourceUrl: https://example.org/esempio/milano-x-cup-4
+---
+Event: Milano X Cup #4
+Type: 3on3; Swiss + Single Elimination (Best of 3)  Player Count: 32
+Winning Combos:
+1st Place: blader_ale WizardRod 1-60H (First Stage & Final Stage) SharkScale 1-70LR (First Stage & Final Stage) PegasusBlast W9-60LR (Final Stage)
+2nd Place: Mike-77  Cobalt Dragoon 5-60 Elevate (First & Final) Silver Wolf 9-60 FB (First & Final) Wizard Rod 1-60 Hexa (First & Final)
+3rd Place: Gio_Bey  •HoverWyvern 9-60K •ShARKSCALE 1-70 low rush •WizardRod 9-60B
+Optional Rules: Own finish, Out-of-bounds finish

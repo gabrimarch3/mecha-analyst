@@ -1,0 +1,15 @@
+---
+tournamentId: 2026-11-15-roma-beyblade-open
+name: Roma Beyblade Open (ESEMPIO)
+date: 2026-11-15
+ranked: true
+stadium: Xtreme Stadium
+playerCount: 80
+format: 3on3
+sourceUrl: https://example.org/esempio/roma-beyblade-open
+---
+ROMA BEYBLADE OPEN — 80 bladers!
+Challonge: https://example.org/esempio/bracket
+1st Place - Latte EmperorMight H3-60LR (first and second stage) SharkScale 1-70LR WizardRod 1-60H
+2nd Place - bcpaws PhoenixWing 9-60W  SilverWolf 3-60FB  Wizard Rod 1-60 H
+3rd Place - Shawn51 Dran 1-60R  Cobalt Dragoon 5-60E  Golem Rock 1-60H

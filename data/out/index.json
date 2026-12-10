@@ -1,0 +1,13 @@
+{
+  "latest": "2026-12-10",
+  "snapshots": [
+    {
+      "asOf": "2026-12-10",
+      "generatedAt": "2026-12-10T16:38:41.013Z",
+      "demo": true,
+      "tournaments": 7,
+      "entries": 21,
+      "unmatched": 4
+    }
+  ]
+}

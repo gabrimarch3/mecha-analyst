@@ -1,42 +1,42 @@
 # Mecha Analyst
 
-Il bot **Mecha Roster** con il modulo **Mecha Analyst**: ogni lunedì alle 19:37 legge i risultati dei tornei WBO di Beyblade X e pubblica in **#meta-beyblade-x** le combo più forti dell'ultimo mese, cosa è cambiato rispetto al mese prima e una domanda per far partire la discussione. Sotto al post apre un thread "Meta gg/mm – parliamone".
+Tracker del meta competitivo di **Beyblade X** per la community Mecha Roster: bot Discord + pagina web.
+Misura le **presenze a podio (1°–3°)** su finestre mobili di 30/60/90 giorni. **Non è un win-rate**, e c'è un
+survivorship bias dichiarato: vediamo solo chi arriva a podio.
+
+## Come funziona
+
+```
+data/raw/*.txt|csv ──► npm run build:data ──► data/out/snapshots/<data>/  (+ latest/, index.json)
+        ▲                     │                      │
+data/catalog/parts.json       └──► data/review/unmatched.json   ├──► bot Discord (/meta, post del lunedì)
+data/catalog/aliases.json                                        └──► web Next.js (npm run build)
+```
+
+- **Sorgente primaria:** i risultati incollati a mano in `data/raw/` (vedi `data/raw/README.md`). Niente scraping live.
+- **Catalogo locale:** `data/catalog/parts.json` (BX/UX, CX con lock chip / main blade / assist blade) e `aliases.json`.
+- **Niente indovinelli:** ciò che non è certo va in `data/review/unmatched.json` con la riga grezza e il motivo.
+  Aggiungi l'alias giusto e lancia `npm run review:apply`.
+- **Doppio conteggio:** `tournamentId` → `entryId` (giocatore a podio) → combo. Una combo conta una sola volta per giocatore.
+- **Punteggio pesato:** `peso piazzamento (3/2/1) × log2(max(giocatori, 4))`, in `src/pipeline/scoring.ts`.
+- Se `data/raw/` è vuota, la pipeline usa le fixture di `data/fixtures/raw/` e marca lo snapshot come **demo**:
+  il bot non pubblica il post settimanale con dati di esempio.
 
 ## Comandi
 
-| Comando | Chi | Cosa fa |
-|---|---|---|
-| `/meta` | tutti | Top 10 combo dell'ultimo mese |
-| `/combo blade:<nome>` | tutti | Le configurazioni di una blade arrivate sul podio (con suggerimenti mentre scrivi) |
-| `/meta-aggiorna [pubblica]` | staff (Gestire messaggi) | Rilegge il thread WBO. Senza opzioni mostra un'anteprima solo a te; con `pubblica: True` invia subito il post settimanale |
+| Comando | Cosa fa |
+|---|---|
+| `npm run build:data` | Genera lo snapshot in `data/out/` (`-- --as-of 2026-12-10` per una data precisa) |
+| `npm run review:apply` | Rilegge gli alias, riprocessa e mostra cosa è stato risolto |
+| `npm run ingest:wbo-usage` | Facoltativo: salva le ultime pagine del thread WBO in `data/raw-wbo/` (cache 7 giorni, 5 s tra le richieste; se il sito blocca le richieste automatiche si ferma) |
+| `npm test` | Test Vitest |
+| `npm run build` | Build della pagina web Next.js |
+| `npm run bot` | Avvia il bot Discord |
 
-## Da dove prende i dati
+## Bot Discord
 
-Dal thread pubblico del forum WBO *Winning Combinations at WBO Organized Events – Beyblade X (BBX)*, dove gli organizzatori scrivono le combo dei primi 3 classificati di ogni torneo. Non esiste un'API: il bot legge le ultime pagine del thread (6 di default, con 4 secondi di pausa tra una pagina e l'altra) e interpreta il testo.
+`/meta`, `/parti`, `/combo`, `/meta-aggiorna` (staff). Ogni lunedì alle 19:37 ricostruisce lo snapshot e pubblica in
+#meta-beyblade-x come "Mecha Analyst" (webhook), aprendo un thread di discussione.
 
-Punteggio: 1° posto = 3 punti, 2° = 2, 3° (o piazzamento non indicato) = 1. Classifica sugli ultimi 30 giorni, confrontata con i 30 giorni precedenti.
-
-Se in un mese ci sono meno di 3 tornei nuovi, invece della classifica pubblica un messaggio breve con una domanda alla community.
-
-**Limiti onesti:** ogni post del forum è scritto a mano, quindi qualche combo scritta in modo strano può sfuggire. Le parti uscite dopo dicembre 2026 vanno aggiunte in `mecha_analyst/parts.py` (le blade scritte tutte attaccate, tipo `NuovaBlade`, vengono comunque riconosciute).
-
-## Deploy su Dokploy
-
-1. **Metti il codice su un repository Git** (GitHub, GitLab o Gitea collegato a Dokploy). Non caricare mai il file `.env`, che è già escluso da `.gitignore`.
-2. In Dokploy: **Create Service → Application**, scegli il repository e come Build Type **Dockerfile**.
-3. Scheda **Environment**: copia il contenuto di `.env.example` e compila:
-   - `DISCORD_TOKEN`: il token del bot Mecha Roster (lo stesso usato dal server MCP; vanno bene entrambi connessi insieme)
-   - `WEBHOOK_URL`: l'URL del webhook "Mecha Analyst" (lo trovi in Discord, nelle impostazioni del canale #meta-beyblade-x → Integrazioni → Webhook)
-4. Scheda **Advanced → Volumes / Mounts**: aggiungi un volume montato su `/data` (serve a conservare lo storico per il confronto settimana su settimana).
-5. **Deploy**. Nei log dovresti vedere `Connesso come Mecha Roster#3239` e poi `Letti N post`.
-6. In Discord usa `/meta-aggiorna` per vedere l'anteprima; se ti piace, `/meta-aggiorna pubblica: True` per il primo post.
-
-In alternativa, su qualsiasi server con Docker: crea `.env` da `.env.example` e lancia `docker compose up -d --build`.
-
-## Prova senza Discord
-
-```bash
-pip install -r requirements.txt
-python -m mecha_analyst.cli --pages 2   # legge il thread WBO e stampa il post
-python tests/test_offline.py            # test su dati di esempio, senza internet
-```
+Deploy su Dokploy: build da `Dockerfile`, volume su `/data`, variabili come in `.env.example`.
+Ogni push su `main` rideploya.

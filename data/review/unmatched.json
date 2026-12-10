@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-12-10",
+  "count": 4,
+  "records": [
+    {
+      "tournamentId": "2026-08-30-venezia-summer-clash",
+      "entryId": "2026-08-30-venezia-summer-clash#p2-1",
+      "raw": "2nd Place: Elena  DranBuster 1-60LR  SilverWolf 2-55FB  WizardRod 1-60H",
+      "reason": "unknown_ratchet",
+      "detail": "2-55",
+      "source": "2026-08-30-venezia-summer-clash.txt"
+    },
+    {
+      "tournamentId": "2026-11-15-roma-beyblade-open",
+      "entryId": "2026-11-15-roma-beyblade-open#p3-1",
+      "raw": "3rd Place - Shawn51 Dran 1-60R  Cobalt Dragoon 5-60E  Golem Rock 1-60H",
+      "reason": "ambiguous_blade",
+      "detail": "\"Dran\" è solo una parte CX (lock chip o main blade): manca il resto",
+      "source": "2026-11-15-roma-beyblade-open.txt"
+    },
+    {
+      "tournamentId": "2026-11-29-torino-spin-league",
+      "entryId": "2026-11-29-torino-spin-league#p3-1",
+      "raw": "THIRD: Castbey CobaltDragoon 5-60E  SharkScale 1-70LowRush  WizardRod 1-60Hx",
+      "reason": "unknown_bit",
+      "detail": "Hx",
+      "source": "2026-11-29-torino-spin-league.txt"
+    },
+    {
+      "tournamentId": "2026-11-29-torino-spin-league",
+      "entryId": "2026-11-29-torino-spin-league#p2-1",
+      "raw": "SECOND: frostlord Wizard-Rod 6-60 Low Orb , MysteryHorn 3-60F , PhoenixWing 9-60Rush",
+      "reason": "unknown_blade",
+      "detail": "MysteryHorn",
+      "source": "2026-11-29-torino-spin-league.txt"
+    }
+  ]
+}

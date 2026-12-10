@@ -1,0 +1,14 @@
+---
+tournamentId: 2026-10-11-napoli-xtreme-night
+name: Napoli Xtreme Night (ESEMPIO)
+date: 2026-10-11
+ranked: false
+stadium: Wide Xtreme Stadium
+playerCount: 8
+format: 3on3
+sourceUrl: https://example.org/esempio/napoli-xtreme-night
+---
+🔥Winning Combos🔥
+🏆#1 Ciro_X  DranSword 3-60F  HellsScythe 4-60T  KnightShield 3-80N
+🏆#2 Peppe   PhoenixWing 9-60LR  WizardRod 1-60H  TyranoBeat 1-70R
+🏆#3 Anna    Cobalt Dragoon 5-60 Elevate  Wizard Rod 9-60 Ball  Silver Wolf 9-60 Free Ball

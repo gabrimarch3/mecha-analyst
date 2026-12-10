@@ -1,0 +1,14 @@
+---
+tournamentId: 2026-09-20-firenze-ranked-cup
+name: Firenze Ranked Cup (ESEMPIO)
+date: 2026-09-20
+ranked: true
+stadium: Xtreme Stadium
+playerCount: 48
+format: 3on3
+sourceUrl: https://example.org/esempio/firenze-ranked-cup
+---
+Firenze Ranked Cup — Bracket Type and Battle Type: 3on3; Single Elimination (Best of 3) Player Count: 48
+1st: Apex: SolEclipse Heavy9-60Jolt (First Stage & Final Stage) SharkScale 1-60Rush (First Stage & Final Stage) WizardRod 6-60Hexa (First Stage & Final Stage)
+2nd: Kabl: PhoenixWing 9-60Kick (First Stage & Final Stage) SharkScale 1-70Low Rush WizardRod 1-60H
+3rd: Axcell: WizardRod 1-60Hexa  SharkScale 3-60Jolt  WyvernHover 1-70Rush

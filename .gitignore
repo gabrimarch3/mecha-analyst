@@ -1,3 +1,8 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
 .env
-__pycache__/
-*.sqlite3
+data/cache/
+data/raw-wbo/
+data/state.json

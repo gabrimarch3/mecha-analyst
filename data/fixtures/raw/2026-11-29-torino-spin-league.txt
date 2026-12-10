@@ -1,0 +1,14 @@
+---
+tournamentId: 2026-11-29-torino-spin-league
+name: Torino Spin League (ESEMPIO)
+date: 2026-11-29
+ranked: false
+stadium: Wide Xtreme Stadium
+playerCount: 14
+format: 3on3
+sourceUrl: https://example.org/esempio/torino-spin-league
+---
+Torino Spin League - risultati
+FIRST: Kitsune Miku WizardRod 1-60Hexa CobaltDragoon 5-60Elevate SilverWolf 9-60Free Ball
+SECOND: frostlord Wizard-Rod 6-60 Low Orb , MysteryHorn 3-60F , PhoenixWing 9-60Rush
+THIRD: Castbey CobaltDragoon 5-60E  SharkScale 1-70LowRush  WizardRod 1-60Hx

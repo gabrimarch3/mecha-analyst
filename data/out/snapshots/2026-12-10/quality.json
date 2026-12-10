@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-10",
+  "demo": true,
+  "rawDir": "data/fixtures/raw",
+  "generatedAt": "2026-12-10T16:38:41.013Z",
+  "rawFiles": [
+    "2026-08-30-venezia-summer-clash.txt",
+    "2026-09-20-firenze-ranked-cup.txt",
+    "2026-10-11-napoli-xtreme-night.txt",
+    "2026-10-25-bologna-monthly.csv",
+    "2026-11-15-roma-beyblade-open.txt",
+    "2026-11-29-torino-spin-league.txt",
+    "2026-12-06-milano-x-cup-4.txt"
+  ],
+  "tournamentsIncluded": [
+    {
+      "tournamentId": "2026-12-06-milano-x-cup-4",
+      "name": "Milano X Cup #4 (ESEMPIO)",
+      "date": "2026-12-06",
+      "entries": 3,
+      "combos": 9,
+      "sourceUrl": "https://example.org/esempio/milano-x-cup-4"
+    },
+    {
+      "tournamentId": "2026-11-29-torino-spin-league",
+      "name": "Torino Spin League (ESEMPIO)",
+      "date": "2026-11-29",
+      "entries": 3,
+      "combos": 7,
+      "sourceUrl": "https://example.org/esempio/torino-spin-league"
+    },
+    {
+      "tournamentId": "2026-11-15-roma-beyblade-open",
+      "name": "Roma Beyblade Open (ESEMPIO)",
+      "date": "2026-11-15",
+      "entries": 3,
+      "combos": 8,
+      "sourceUrl": "https://example.org/esempio/roma-beyblade-open"
+    },
+    {
+      "tournamentId": "2026-10-25-bologna-monthly",
+      "name": "Bologna Monthly (ESEMPIO)",
+      "date": "2026-10-25",
+      "entries": 3,
+      "combos": 9,
+      "sourceUrl": "https://example.org/esempio/bologna-monthly"
+    },
+    {
+      "tournamentId": "2026-10-11-napoli-xtreme-night",
+      "name": "Napoli Xtreme Night (ESEMPIO)",
+      "date": "2026-10-11",
+      "entries": 3,
+      "combos": 9,
+      "sourceUrl": "https://example.org/esempio/napoli-xtreme-night"
+    },
+    {
+      "tournamentId": "2026-09-20-firenze-ranked-cup",
+      "name": "Firenze Ranked Cup (ESEMPIO)",
+      "date": "2026-09-20",
+      "entries": 3,
+      "combos": 9,
+      "sourceUrl": "https://example.org/esempio/firenze-ranked-cup"
+    },
+    {
+      "tournamentId": "2026-08-30-venezia-summer-clash",
+      "name": "Venezia Summer Clash (ESEMPIO)",
+      "date": "2026-08-30",
+      "entries": 3,
+      "combos": 8,
+      "sourceUrl": "https://example.org/esempio/venezia-summer-clash"
+    }
+  ],
+  "totals": {
+    "tournaments": 7,
+    "entries": 21,
+    "combos": 59,
+    "unmatched": 4
+  },
+  "unmatchedByReason": {
+    "unknown_ratchet": 1,
+    "ambiguous_blade": 1,
+    "unknown_bit": 1,
+    "unknown_blade": 1
+  },
+  "methodology": [
+    "Contiamo solo le presenze a podio (1°–3° posto) riportate dagli organizzatori. Non è un win-rate.",
+    "Survivorship bias: vediamo solo le combo di chi arriva a podio, non quelle eliminate ai gironi né quanto sono state usate in totale. Una combo assente non è per forza debole.",
+    "Una presenza = un giocatore a podio (entry). In un deck 3on3 ogni combo conta una volta per giocatore, anche se dichiarata per più fasi; i giocatori, le combo e i tornei sono contati separatamente (tournamentId, entryId, combo).",
+    "Punteggio pesato: peso piazzamento (1°=3, 2°=2, 3°=1) × log2(max(giocatori, 4)). I tornei più grandi pesano di più.",
+    "Le finestre (30/60/90 giorni) terminano alla data dello snapshot; il delta confronta con la finestra precedente di pari durata.",
+    "Le righe che non riusciamo a interpretare con certezza non vengono indovinate: finiscono in data/review/unmatched.json e vanno risolte aggiungendo alias in data/catalog/aliases.json."
+  ]
+}

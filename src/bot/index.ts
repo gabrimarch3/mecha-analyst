@@ -1,0 +1,218 @@
+/**
+ * Bot Discord "Mecha Roster" con il modulo Mecha Analyst.
+ *
+ * - All'avvio e ogni lunedì costruisce uno snapshot da data/raw (snapshot settimanale, niente scraping live).
+ * - Il post settimanale esce col nome "Mecha Analyst" tramite il webhook di #meta-beyblade-x.
+ * - I comandi leggono solo gli aggregati pre-calcolati.
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
+import {
+  ApplicationCommandOptionType,
+  Client,
+  Events,
+  GatewayIntentBits,
+  PermissionFlagsBits,
+  REST,
+  Routes,
+  WebhookClient,
+  type ChatInputCommandInteraction,
+  type TextChannel,
+} from "discord.js";
+import { buildData, todayRome } from "../pipeline/build-data";
+import { Catalog } from "../pipeline/catalog";
+import { PART_TYPES, viewKey, type Aggregates, type PartType } from "../schema/types";
+import { PART_LABELS, bladeEmbed, metaEmbed, partsEmbed, weeklyEmbed } from "./embeds";
+
+const env = (name: string, fallback = "") => process.env[name]?.trim() || fallback;
+const cfg = {
+  token: env("DISCORD_TOKEN"),
+  guildId: env("GUILD_ID"),
+  webhookUrl: env("WEBHOOK_URL"),
+  channelId: env("META_CHANNEL_ID"),
+  postWeekday: Number(env("POST_WEEKDAY", "0")), // 0 = lunedì
+  postHour: Number(env("POST_HOUR", "19")),
+  postMinute: Number(env("POST_MINUTE", "37")),
+  outDir: env("OUT_DIR", existsSync("/data") ? "/data/out" : "data/out"),
+  statePath: env("STATE_PATH", existsSync("/data") ? "/data/state.json" : "data/state.json"),
+};
+if (!cfg.token) throw new Error("Manca DISCORD_TOKEN");
+
+let agg: Aggregates;
+const blades = (() => {
+  const c = Catalog.load();
+  return [...new Set([...c.blades.values()].map((b) => b.name))].sort();
+})();
+
+function rebuild(): Aggregates {
+  agg = buildData({ outDir: cfg.outDir, reviewDir: dirname(cfg.outDir) + "/review" }).aggregates;
+  return agg;
+}
+
+const view = (window = 30, rankedOnly = false, minPlayers = 0) => agg.views[viewKey(window, rankedOnly, "all", minPlayers)];
+
+// ---------- Stato (ultimo post settimanale) ----------
+type State = { lastWeekly?: string };
+const loadState = (): State => (existsSync(cfg.statePath) ? JSON.parse(readFileSync(cfg.statePath, "utf8")) : {});
+const saveState = (s: State) => {
+  mkdirSync(dirname(cfg.statePath), { recursive: true });
+  writeFileSync(cfg.statePath, JSON.stringify(s));
+};
+
+function romeNow() {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+      .formatToParts(new Date())
+      .map((p) => [p.type, p.value]),
+  );
+  const weekday = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(parts.weekday);
+  return { weekday, hour: Number(parts.hour), minute: Number(parts.minute) };
+}
+
+function isoWeek(date = new Date()): string {
+  const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+  const day = d.getUTCDay() || 7;
+  d.setUTCDate(d.getUTCDate() + 4 - day);
+  const year = d.getUTCFullYear();
+  const week = Math.ceil(((d.getTime() - Date.UTC(year, 0, 1)) / 86400000 + 1) / 7);
+  return `${year}-W${String(week).padStart(2, "0")}`;
+}
+
+// ---------- Post settimanale ----------
+const client = new Client({ intents: [GatewayIntentBits.Guilds] });
+
+async function publishWeekly(): Promise<string> {
+  rebuild();
+  if (agg.demo) return "⏸️ Snapshot di ESEMPIO (data/raw è vuota): post settimanale non pubblicato.";
+  const week = isoWeek();
+  const embed = weeklyEmbed(agg, view(30), Number(week.slice(-2)));
+  const threadName = `Meta ${agg.asOf.slice(8, 10)}/${agg.asOf.slice(5, 7)} – parliamone`;
+
+  let channelId: string;
+  let messageId: string;
+  if (cfg.webhookUrl) {
+    const webhook = new WebhookClient({ url: cfg.webhookUrl });
+    const msg = await webhook.send({ username: "Mecha Analyst", embeds: [embed] });
+    channelId = msg.channel_id;
+    messageId = msg.id;
+  } else {
+    const channel = (await client.channels.fetch(cfg.channelId)) as TextChannel;
+    const msg = await channel.send({ embeds: [embed] });
+    channelId = channel.id;
+    messageId = msg.id;
+  }
+  try {
+    const channel = (await client.channels.fetch(channelId)) as TextChannel;
+    await channel.threads.create({ name: threadName, startMessage: messageId, autoArchiveDuration: 10080 });
+  } catch (e) {
+    console.warn("Thread di discussione non creato:", e);
+  }
+  saveState({ ...loadState(), lastWeekly: week });
+  return `✅ Post settimanale pubblicato (${week}).`;
+}
+
+function startScheduler() {
+  setInterval(async () => {
+    const now = romeNow();
+    if (now.weekday !== cfg.postWeekday || now.hour !== cfg.postHour || now.minute !== cfg.postMinute) return;
+    if (loadState().lastWeekly === isoWeek()) return;
+    try {
+      console.log(await publishWeekly());
+    } catch (e) {
+      console.error("Post settimanale non riuscito:", e);
+    }
+  }, 30_000);
+}
+
+// ---------- Comandi slash ----------
+const windowOption = {
+  name: "finestra",
+  description: "Periodo analizzato",
+  type: ApplicationCommandOptionType.Integer,
+  required: false,
+  choices: [30, 60, 90].map((d) => ({ name: `${d} giorni`, value: d })),
+} as const;
+
+const commands = [
+  {
+    name: "meta",
+    description: "Le combo Beyblade X più presenti sul podio",
+    options: [
+      windowOption,
+      { name: "solo_ranked", description: "Solo tornei ranked", type: ApplicationCommandOptionType.Boolean, required: false },
+      {
+        name: "giocatori_min",
+        description: "Solo tornei con almeno N giocatori",
+        type: ApplicationCommandOptionType.Integer,
+        required: false,
+        choices: [0, 16, 32, 64].map((n) => ({ name: n ? `≥ ${n}` : "tutti", value: n })),
+      },
+    ],
+  },
+  {
+    name: "parti",
+    description: "Le singole parti più presenti sul podio",
+    options: [
+      { name: "tipo", description: "Tipo di parte", type: ApplicationCommandOptionType.String, required: true, choices: PART_TYPES.map((t) => ({ name: PART_LABELS[t], value: t })) },
+      windowOption,
+    ],
+  },
+  {
+    name: "combo",
+    description: "Le configurazioni di una blade arrivate sul podio",
+    options: [{ name: "blade", description: "Es. Wizard Rod", type: ApplicationCommandOptionType.String, required: true, autocomplete: true }, windowOption],
+  },
+  {
+    name: "meta-aggiorna",
+    description: "(Staff) Ricostruisce lo snapshot; con pubblica=True invia il post settimanale",
+    default_member_permissions: PermissionFlagsBits.ManageMessages.toString(),
+    dm_permission: false,
+    options: [{ name: "pubblica", description: "Pubblica subito in #meta-beyblade-x", type: ApplicationCommandOptionType.Boolean, required: false }],
+  },
+];
+
+async function handle(i: ChatInputCommandInteraction) {
+  const window = i.options.getInteger("finestra") ?? (i.commandName === "combo" ? 90 : 30);
+  if (i.commandName === "meta") {
+    const v = view(window, i.options.getBoolean("solo_ranked") ?? false, i.options.getInteger("giocatori_min") ?? 0);
+    return i.reply({ embeds: [metaEmbed(agg, v)] });
+  }
+  if (i.commandName === "parti") {
+    return i.reply({ embeds: [partsEmbed(agg, view(window), i.options.getString("tipo", true) as PartType)] });
+  }
+  if (i.commandName === "combo") {
+    return i.reply({ embeds: [bladeEmbed(agg, view(window), i.options.getString("blade", true))] });
+  }
+  if (i.commandName === "meta-aggiorna") {
+    await i.deferReply({ ephemeral: true });
+    if (i.options.getBoolean("pubblica")) return i.editReply(await publishWeekly());
+    rebuild();
+    return i.editReply({ content: `Anteprima (snapshot ${agg.asOf}${agg.demo ? ", DATI DI ESEMPIO" : ""}):`, embeds: [weeklyEmbed(agg, view(30), Number(isoWeek().slice(-2)))] });
+  }
+}
+
+client.on(Events.InteractionCreate, async (i) => {
+  try {
+    if (i.isAutocomplete() && i.commandName === "combo") {
+      const q = i.options.getFocused().toLowerCase();
+      const cx = [...new Set(view(90).combos.filter((c) => c.build.kind === "cx").map((c) => (c.build.kind === "cx" ? `${c.build.lockChip} ${c.build.mainBlade}` : "")))];
+      return i.respond([...blades, ...cx].filter((b) => b.toLowerCase().includes(q)).slice(0, 25).map((b) => ({ name: b, value: b })));
+    }
+    if (i.isChatInputCommand()) await handle(i);
+  } catch (e) {
+    console.error(e);
+    if (i.isRepliable() && !i.replied) await i.reply({ content: "⚠️ Qualcosa è andato storto.", ephemeral: true }).catch(() => {});
+  }
+});
+
+client.once(Events.ClientReady, async (c) => {
+  console.log(`Connesso come ${c.user.tag}`);
+  const rest = new REST().setToken(cfg.token);
+  const route = cfg.guildId ? Routes.applicationGuildCommands(c.user.id, cfg.guildId) : Routes.applicationCommands(c.user.id);
+  await rest.put(route, { body: commands });
+  console.log(`Comandi registrati: ${commands.map((x) => "/" + x.name).join(", ")}`);
+  startScheduler();
+});
+
+rebuild();
+client.login(cfg.token);
