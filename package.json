@@ -16,7 +16,8 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "catalog:images": "tsx src/catalog/sync-images.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

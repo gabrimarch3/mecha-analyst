@@ -27,7 +27,7 @@ describe("parsePost", () => {
         "3rd Place: gio ShARKSCALE 1-70 low rush  Wizard-Rod 9-60Ball",
     );
     expect(combos).toEqual([
-      [1, "ale", ["Wizard Rod 1-60 Hexa", "Shark Scale 1-70 Low Rush", "Hover Wyvern 9-60 Kick"]],
+      [1, "ale", ["Wizard Rod 1-60 Hexa", "Shark Scale 1-70 Low Rush", "Wyvern Hover 9-60 Kick"]],
       [2, "Mike-77", ["Cobalt Dragoon 5-60 Elevate", "Silver Wolf 9-60 Free Ball"]],
       [3, "gio", ["Shark Scale 1-70 Low Rush", "Wizard Rod 9-60 Ball"]],
     ]);

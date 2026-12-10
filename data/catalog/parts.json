@@ -1,97 +1,392 @@
 {
   "$comment": "Catalogo locale delle parti Beyblade X (nomi Takara Tomy). Nessun fetch runtime: aggiornalo a mano quando escono parti nuove. Le forme alternative vanno in aliases.json.",
   "blades": [
-    { "name": "Dran Sword", "generation": "BX" },
-    { "name": "Hells Scythe", "generation": "BX" },
-    { "name": "Wizard Arrow", "generation": "BX" },
-    { "name": "Knight Shield", "generation": "BX" },
-    { "name": "Knight Lance", "generation": "BX" },
-    { "name": "Shark Edge", "generation": "BX" },
-    { "name": "Leon Claw", "generation": "BX" },
-    { "name": "Viper Tail", "generation": "BX" },
-    { "name": "Rhino Horn", "generation": "BX" },
-    { "name": "Dran Dagger", "generation": "BX" },
-    { "name": "Hells Chain", "generation": "BX" },
-    { "name": "Phoenix Wing", "generation": "BX" },
-    { "name": "Wyvern Gale", "generation": "BX" },
-    { "name": "Unicorn Sting", "generation": "BX" },
-    { "name": "Sphinx Cowl", "generation": "BX" },
-    { "name": "Tyranno Beat", "generation": "BX" },
-    { "name": "Weiss Tiger", "generation": "BX" },
-    { "name": "Cobalt Dragoon", "generation": "BX" },
-    { "name": "Cobalt Drake", "generation": "BX" },
-    { "name": "Black Shell", "generation": "BX" },
-    { "name": "Phoenix Feather", "generation": "BX" },
-    { "name": "Crimson Garuda", "generation": "BX" },
-    { "name": "Talon Ptera", "generation": "BX" },
-    { "name": "Roar Tyranno", "generation": "BX" },
-    { "name": "Savage Bear", "generation": "BX" },
-    { "name": "Bite Croc", "generation": "BX" },
-    { "name": "Knife Shinobi", "generation": "BX" },
-    { "name": "Keel Shark", "generation": "BX" },
-    { "name": "Whale Wave", "generation": "BX" },
-    { "name": "Gill Shark", "generation": "BX" },
-    { "name": "Driger Slash", "generation": "BX" },
-    { "name": "Dragoon Storm", "generation": "BX" },
-    { "name": "Dranzer Spiral", "generation": "BX" },
-    { "name": "Tricera Press", "generation": "BX" },
-    { "name": "Samurai Calibur", "generation": "BX" },
-    { "name": "Yell Kong", "generation": "BX" },
-    { "name": "Steel Samurai", "generation": "BX" },
-    { "name": "Tusk Mammoth", "generation": "BX" },
-    { "name": "Croc Crunch", "generation": "BX" },
-    { "name": "Shelter Drake", "generation": "BX" },
-    { "name": "Ptera Swing", "generation": "BX" },
-    { "name": "Dran Buster", "generation": "UX" },
-    { "name": "Hells Hammer", "generation": "UX" },
-    { "name": "Wizard Rod", "generation": "UX" },
-    { "name": "Shinobi Shadow", "generation": "UX" },
-    { "name": "Leon Crest", "generation": "UX" },
-    { "name": "Phoenix Rudder", "generation": "UX" },
-    { "name": "Silver Wolf", "generation": "UX" },
-    { "name": "Samurai Saber", "generation": "UX" },
-    { "name": "Knight Mail", "generation": "UX" },
-    { "name": "Impact Drake", "generation": "UX" },
-    { "name": "Ghost Circle", "generation": "UX" },
-    { "name": "Golem Rock", "generation": "UX" },
-    { "name": "Scorpio Spear", "generation": "UX" },
-    { "name": "Shark Scale", "generation": "UX" },
-    { "name": "Meteor Dragoon", "generation": "UX" },
-    { "name": "Mummy Curse", "generation": "UX" },
-    { "name": "Clock Mirage", "generation": "UX" },
-    { "name": "Hover Wyvern", "generation": "UX" },
-    { "name": "Aero Pegasus", "generation": "UX" }
+    {
+      "name": "Dran Sword",
+      "generation": "BX"
+    },
+    {
+      "name": "Hells Scythe",
+      "generation": "BX"
+    },
+    {
+      "name": "Wizard Arrow",
+      "generation": "BX"
+    },
+    {
+      "name": "Knight Shield",
+      "generation": "BX"
+    },
+    {
+      "name": "Knight Lance",
+      "generation": "BX"
+    },
+    {
+      "name": "Shark Edge",
+      "generation": "BX"
+    },
+    {
+      "name": "Leon Claw",
+      "generation": "BX"
+    },
+    {
+      "name": "Viper Tail",
+      "generation": "BX"
+    },
+    {
+      "name": "Rhino Horn",
+      "generation": "BX"
+    },
+    {
+      "name": "Dran Dagger",
+      "generation": "BX"
+    },
+    {
+      "name": "Hells Chain",
+      "generation": "BX"
+    },
+    {
+      "name": "Phoenix Wing",
+      "generation": "BX"
+    },
+    {
+      "name": "Wyvern Gale",
+      "generation": "BX"
+    },
+    {
+      "name": "Unicorn Sting",
+      "generation": "BX"
+    },
+    {
+      "name": "Sphinx Cowl",
+      "generation": "BX"
+    },
+    {
+      "name": "Tyranno Beat",
+      "generation": "BX"
+    },
+    {
+      "name": "Weiss Tiger",
+      "generation": "BX"
+    },
+    {
+      "name": "Cobalt Dragoon",
+      "generation": "BX"
+    },
+    {
+      "name": "Cobalt Drake",
+      "generation": "BX"
+    },
+    {
+      "name": "Black Shell",
+      "generation": "BX"
+    },
+    {
+      "name": "Phoenix Feather",
+      "generation": "BX"
+    },
+    {
+      "name": "Crimson Garuda",
+      "generation": "BX"
+    },
+    {
+      "name": "Talon Ptera",
+      "generation": "BX"
+    },
+    {
+      "name": "Tyranno Roar",
+      "generation": "BX"
+    },
+    {
+      "name": "Savage Bear",
+      "generation": "BX"
+    },
+    {
+      "name": "Bite Croc",
+      "generation": "BX"
+    },
+    {
+      "name": "Shinobi Knife",
+      "generation": "BX"
+    },
+    {
+      "name": "Keel Shark",
+      "generation": "BX"
+    },
+    {
+      "name": "Whale Wave",
+      "generation": "BX"
+    },
+    {
+      "name": "Shark Gill",
+      "generation": "BX"
+    },
+    {
+      "name": "Driger Slash",
+      "generation": "BX"
+    },
+    {
+      "name": "Dragoon Storm",
+      "generation": "BX"
+    },
+    {
+      "name": "Dranzer Spiral",
+      "generation": "BX"
+    },
+    {
+      "name": "Tricera Press",
+      "generation": "BX"
+    },
+    {
+      "name": "Samurai Calibur",
+      "generation": "BX"
+    },
+    {
+      "name": "Yell Kong",
+      "generation": "BX"
+    },
+    {
+      "name": "Samurai Steel",
+      "generation": "BX"
+    },
+    {
+      "name": "Mammoth Tusk",
+      "generation": "BX"
+    },
+    {
+      "name": "Croc Crunch",
+      "generation": "BX"
+    },
+    {
+      "name": "Shelter Drake",
+      "generation": "BX"
+    },
+    {
+      "name": "Ptera Swing",
+      "generation": "BX"
+    },
+    {
+      "name": "Dran Buster",
+      "generation": "UX"
+    },
+    {
+      "name": "Hells Hammer",
+      "generation": "UX"
+    },
+    {
+      "name": "Wizard Rod",
+      "generation": "UX"
+    },
+    {
+      "name": "Shinobi Shadow",
+      "generation": "UX"
+    },
+    {
+      "name": "Leon Crest",
+      "generation": "UX"
+    },
+    {
+      "name": "Phoenix Rudder",
+      "generation": "UX"
+    },
+    {
+      "name": "Silver Wolf",
+      "generation": "UX"
+    },
+    {
+      "name": "Samurai Saber",
+      "generation": "UX"
+    },
+    {
+      "name": "Knight Mail",
+      "generation": "UX"
+    },
+    {
+      "name": "Impact Drake",
+      "generation": "UX"
+    },
+    {
+      "name": "Ghost Circle",
+      "generation": "UX"
+    },
+    {
+      "name": "Golem Rock",
+      "generation": "UX"
+    },
+    {
+      "name": "Scorpio Spear",
+      "generation": "UX"
+    },
+    {
+      "name": "Shark Scale",
+      "generation": "UX"
+    },
+    {
+      "name": "Meteor Dragoon",
+      "generation": "UX"
+    },
+    {
+      "name": "Mummy Curse",
+      "generation": "UX"
+    },
+    {
+      "name": "Clock Mirage",
+      "generation": "UX"
+    },
+    {
+      "name": "Wyvern Hover",
+      "generation": "UX"
+    },
+    {
+      "name": "Aero Pegasus",
+      "generation": "UX"
+    }
   ],
   "ratchets": [
-    "0-60", "0-70", "0-80",
-    "1-50", "1-60", "1-70", "1-80",
-    "2-60", "2-70", "2-80",
-    "3-60", "3-70", "3-80", "3-85",
-    "4-50", "4-55", "4-60", "4-70", "4-80",
-    "5-60", "5-70", "5-80",
-    "6-60", "6-70", "6-80",
-    "7-55", "7-60", "7-70", "7-80",
+    "0-60",
+    "0-70",
+    "0-80",
+    "1-50",
+    "1-60",
+    "1-70",
+    "1-80",
+    "2-60",
+    "2-70",
+    "2-80",
+    "3-60",
+    "3-70",
+    "3-80",
+    "3-85",
+    "4-50",
+    "4-55",
+    "4-60",
+    "4-70",
+    "4-80",
+    "5-50",
+    "5-60",
+    "5-70",
+    "5-80",
+    "6-60",
+    "6-70",
+    "6-80",
+    "7-55",
+    "7-60",
+    "7-70",
+    "7-80",
     "8-70",
-    "9-60", "9-65", "9-70", "9-80"
+    "8-80",
+    "9-60",
+    "9-65",
+    "9-70",
+    "9-80"
   ],
   "bits": [
-    "Flat", "Ball", "Needle", "High Needle", "Low Flat", "Taper", "High Taper", "Point", "Orb", "Low Orb",
-    "Rush", "Low Rush", "Hexa", "Spike", "Gear Flat", "Gear Ball", "Gear Point", "Gear Needle", "Accel",
-    "Rubber Accel", "Unite", "Cyclone", "Dot", "Glide", "Elevate", "Kick", "Level", "Quake", "Disc Ball",
-    "Free Ball", "Bound Spike", "Wedge", "Merge", "Vortex", "Under Needle", "Jolt", "Trans Point", "Zap",
-    "Ignition", "Metal Needle", "Low Taper"
+    "Flat",
+    "Ball",
+    "Needle",
+    "High Needle",
+    "Low Flat",
+    "Taper",
+    "High Taper",
+    "Point",
+    "Orb",
+    "Low Orb",
+    "Rush",
+    "Low Rush",
+    "Hexa",
+    "Spike",
+    "Gear Flat",
+    "Gear Ball",
+    "Gear Point",
+    "Gear Needle",
+    "Accel",
+    "Rubber Accel",
+    "Unite",
+    "Cyclone",
+    "Dot",
+    "Glide",
+    "Elevate",
+    "Kick",
+    "Level",
+    "Quake",
+    "Disc Ball",
+    "Free Ball",
+    "Bound Spike",
+    "Wedge",
+    "Merge",
+    "Vortex",
+    "Under Needle",
+    "Jolt",
+    "Trans Point",
+    "Zap",
+    "Ignition",
+    "Metal Needle",
+    "Disc Spike",
+    "Free Flat",
+    "Gear Rush",
+    "Gear Unite",
+    "Low Cyclone",
+    "Low Point",
+    "Metal Orb",
+    "Metal Taper",
+    "Narrow",
+    "Trans Kick",
+    "Under Flat",
+    "Wall Ball",
+    "Wall Wedge",
+    "Yielding",
+    "Operate",
+    "Turbo"
   ],
   "cx": {
     "lockChips": [
-      "Dran", "Wizard", "Perseus", "Hells", "Fox", "Pegasus", "Sol", "Wolf", "Emperor", "Phoenix",
-      "Valkyrie", "Cerberus", "Whale", "Bahamut", "Knight", "Ragna"
+      "Dran",
+      "Wizard",
+      "Perseus",
+      "Hells",
+      "Fox",
+      "Pegasus",
+      "Sol",
+      "Wolf",
+      "Emperor",
+      "Phoenix",
+      "Valkyrie",
+      "Cerberus",
+      "Whale",
+      "Bahamut",
+      "Knight",
+      "Ragna",
+      "Leon",
+      "Rhino",
+      "Unicorn"
     ],
     "mainBlades": [
-      "Brave", "Arc", "Dark", "Reaper", "Brush", "Blast", "Eclipse", "Hunt", "Might", "Flare",
-      "Flame", "Blitz", "Fortress", "Rage"
+      "Brave",
+      "Arc",
+      "Dark",
+      "Reaper",
+      "Brush",
+      "Blast",
+      "Eclipse",
+      "Hunt",
+      "Might",
+      "Flare",
+      "Flame",
+      "Blitz",
+      "Fortress",
+      "Rage"
     ],
     "assistBlades": [
-      "Slash", "Round", "Bumper", "Turn", "Wheel", "Heavy", "Jaggy", "Assault", "Charge", "Massive"
+      "Slash",
+      "Round",
+      "Bumper",
+      "Turn",
+      "Wheel",
+      "Heavy",
+      "Jaggy",
+      "Assault",
+      "Charge",
+      "Massive"
     ]
   }
 }

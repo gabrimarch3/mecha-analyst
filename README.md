@@ -28,10 +28,23 @@ data/catalog/aliases.json                                        └──► we
 |---|---|
 | `npm run build:data` | Genera lo snapshot in `data/out/` (`-- --as-of 2026-12-10` per una data precisa) |
 | `npm run review:apply` | Rilegge gli alias, riprocessa e mostra cosa è stato risolto |
+| `npm run catalog:images -- --dir <clone>` | Aggiorna il manifest delle immagini delle parti |
 | `npm run ingest:wbo-usage` | Facoltativo: salva le ultime pagine del thread WBO in `data/raw-wbo/` (cache 7 giorni, 5 s tra le richieste; se il sito blocca le richieste automatiche si ferma) |
 | `npm test` | Test Vitest |
 | `npm run build` | Build della pagina web Next.js |
 | `npm run bot` | Avvia il bot Discord |
+
+## Immagini delle parti
+
+I messaggi del bot mostrano le foto di blade, bit e icone BX/UX/CX prese da
+[Sun-After-the-Reign/Beyblade-X-Parts-Image-Database](https://github.com/Sun-After-the-Reign/Beyblade-X-Parts-Image-Database)
+(foto ufficiali Takara Tomy). Le immagini **non sono copiate** qui: `data/catalog/images.json` le elenca e le linka
+fissate a un commit. Quando escono parti nuove:
+
+```bash
+git clone --depth 1 https://github.com/Sun-After-the-Reign/Beyblade-X-Parts-Image-Database /tmp/bx-img
+npm run catalog:images -- --dir /tmp/bx-img
+```
 
 ## Bot Discord
 

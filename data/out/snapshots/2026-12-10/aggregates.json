@@ -391,31 +391,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.11109999999999999,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -435,6 +410,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.11109999999999999,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -556,7 +556,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -1210,31 +1210,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -1254,6 +1229,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -1370,7 +1370,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -1965,15 +1965,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -1990,15 +1990,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -2125,7 +2125,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -3798,31 +3798,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -3842,6 +3817,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -3958,7 +3958,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -4553,31 +4553,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -4597,6 +4572,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -4713,7 +4713,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -5308,15 +5308,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -5333,15 +5333,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -5468,7 +5468,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -6599,31 +6599,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -6643,6 +6618,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -6759,7 +6759,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -7354,31 +7354,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -7398,6 +7373,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -7514,7 +7514,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -8109,15 +8109,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -8134,15 +8134,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -8269,7 +8269,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -9516,31 +9516,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -9560,6 +9535,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -9676,7 +9676,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -10271,31 +10271,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "9-60",
-            "bit": "Kick"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.16670000000000001,
-          "score": 5,
-          "prevPresences": 1,
-          "prevScore": 9.17,
-          "deltaPresences": 0,
-          "deltaScore": -4.17,
-          "isNew": false,
-          "sources": [
-            "2026-12-06-milano-x-cup-4"
-          ]
-        },
-        {
           "comboKey": "std|Wizard Rod|9-60|Ball",
           "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
@@ -10315,6 +10290,31 @@
           "prevScore": 4.58,
           "deltaPresences": 0,
           "deltaScore": 0.42,
+          "isNew": false,
+          "sources": [
+            "2026-12-06-milano-x-cup-4"
+          ]
+        },
+        {
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wyvern Hover",
+            "ratchet": "9-60",
+            "bit": "Kick"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.16670000000000001,
+          "score": 5,
+          "prevPresences": 1,
+          "prevScore": 9.17,
+          "deltaPresences": 0,
+          "deltaScore": -4.17,
           "isNew": false,
           "sources": [
             "2026-12-06-milano-x-cup-4"
@@ -10431,7 +10431,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -11026,15 +11026,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -11051,15 +11051,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -11186,7 +11186,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -12251,13 +12251,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -12556,7 +12556,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -13189,13 +13189,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -13422,7 +13422,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -14083,15 +14083,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -14108,15 +14108,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -14243,7 +14243,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -15846,13 +15846,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -16079,7 +16079,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -16670,13 +16670,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -16903,7 +16903,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -17564,15 +17564,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -17589,15 +17589,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -17724,7 +17724,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -18785,13 +18785,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -19018,7 +19018,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -19609,13 +19609,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -19842,7 +19842,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -20503,15 +20503,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -20528,15 +20528,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -20663,7 +20663,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -21840,13 +21840,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -22073,7 +22073,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -22664,13 +22664,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -22897,7 +22897,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -23558,15 +23558,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -23583,15 +23583,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -23718,7 +23718,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 1,
             "tournaments": 1,
@@ -24864,13 +24864,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -25193,15 +25193,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -25218,15 +25218,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -25376,7 +25376,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -26309,13 +26309,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -26462,15 +26462,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -26487,15 +26487,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -26637,7 +26637,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -27479,31 +27479,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.11109999999999999,
-          "score": 5.58,
-          "prevPresences": 0,
-          "prevScore": 0,
-          "deltaPresences": 1,
-          "deltaScore": 5.58,
-          "isNew": true,
-          "sources": [
-            "2026-09-20-firenze-ranked-cup"
-          ]
-        },
-        {
           "comboKey": "std|Shark Scale|3-60|Jolt",
           "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
@@ -27529,15 +27504,40 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.11109999999999999,
+          "score": 5.58,
+          "prevPresences": 0,
+          "prevScore": 0,
+          "deltaPresences": 1,
+          "deltaScore": 5.58,
+          "isNew": true,
+          "sources": [
+            "2026-09-20-firenze-ranked-cup"
+          ]
+        },
+        {
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -27554,15 +27554,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -27675,7 +27675,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -29821,13 +29821,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -29974,15 +29974,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -29999,15 +29999,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -30149,7 +30149,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -30896,13 +30896,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -31049,15 +31049,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -31074,15 +31074,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -31224,7 +31224,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -32066,31 +32066,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.11109999999999999,
-          "score": 5.58,
-          "prevPresences": 0,
-          "prevScore": 0,
-          "deltaPresences": 1,
-          "deltaScore": 5.58,
-          "isNew": true,
-          "sources": [
-            "2026-09-20-firenze-ranked-cup"
-          ]
-        },
-        {
           "comboKey": "std|Shark Scale|3-60|Jolt",
           "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
@@ -32116,15 +32091,40 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.11109999999999999,
+          "score": 5.58,
+          "prevPresences": 0,
+          "prevScore": 0,
+          "deltaPresences": 1,
+          "deltaScore": 5.58,
+          "isNew": true,
+          "sources": [
+            "2026-09-20-firenze-ranked-cup"
+          ]
+        },
+        {
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -32141,15 +32141,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -32262,7 +32262,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -33513,13 +33513,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -33666,15 +33666,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -33691,15 +33691,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -33841,7 +33841,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -34588,13 +34588,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -34741,15 +34741,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -34766,15 +34766,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -34916,7 +34916,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -35758,31 +35758,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.11109999999999999,
-          "score": 5.58,
-          "prevPresences": 0,
-          "prevScore": 0,
-          "deltaPresences": 1,
-          "deltaScore": 5.58,
-          "isNew": true,
-          "sources": [
-            "2026-09-20-firenze-ranked-cup"
-          ]
-        },
-        {
           "comboKey": "std|Shark Scale|3-60|Jolt",
           "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
@@ -35808,15 +35783,40 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.11109999999999999,
+          "score": 5.58,
+          "prevPresences": 0,
+          "prevScore": 0,
+          "deltaPresences": 1,
+          "deltaScore": 5.58,
+          "isNew": true,
+          "sources": [
+            "2026-09-20-firenze-ranked-cup"
+          ]
+        },
+        {
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -35833,15 +35833,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -35954,7 +35954,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,
@@ -37321,13 +37321,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -37474,15 +37474,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -37499,15 +37499,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -37649,7 +37649,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -38396,13 +38396,13 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
             "bit": "Kick"
           },
@@ -38549,15 +38549,15 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
+          "comboKey": "std|Shark Scale|3-60|Jolt",
+          "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
+            "blade": "Shark Scale",
+            "ratchet": "3-60",
+            "bit": "Jolt"
           },
           "wins": 0,
           "presences": 1,
@@ -38574,15 +38574,15 @@
           ]
         },
         {
-          "comboKey": "std|Shark Scale|3-60|Jolt",
-          "label": "Shark Scale 3-60 Jolt",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Shark Scale",
-            "ratchet": "3-60",
-            "bit": "Jolt"
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
           },
           "wins": 0,
           "presences": 1,
@@ -38724,7 +38724,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 3,
             "tournaments": 3,
@@ -39566,31 +39566,6 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|1-70|Rush",
-          "label": "Hover Wyvern 1-70 Rush",
-          "generation": "UX",
-          "build": {
-            "kind": "standard",
-            "generation": "UX",
-            "blade": "Hover Wyvern",
-            "ratchet": "1-70",
-            "bit": "Rush"
-          },
-          "wins": 0,
-          "presences": 1,
-          "tournaments": 1,
-          "share": 0.11109999999999999,
-          "score": 5.58,
-          "prevPresences": 0,
-          "prevScore": 0,
-          "deltaPresences": 1,
-          "deltaScore": 5.58,
-          "isNew": true,
-          "sources": [
-            "2026-09-20-firenze-ranked-cup"
-          ]
-        },
-        {
           "comboKey": "std|Shark Scale|3-60|Jolt",
           "label": "Shark Scale 3-60 Jolt",
           "generation": "UX",
@@ -39616,15 +39591,40 @@
           ]
         },
         {
-          "comboKey": "std|Hover Wyvern|9-60|Kick",
-          "label": "Hover Wyvern 9-60 Kick",
+          "comboKey": "std|Wyvern Hover|1-70|Rush",
+          "label": "Wyvern Hover 1-70 Rush",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Hover Wyvern",
+            "blade": "Wyvern Hover",
+            "ratchet": "1-70",
+            "bit": "Rush"
+          },
+          "wins": 0,
+          "presences": 1,
+          "tournaments": 1,
+          "share": 0.11109999999999999,
+          "score": 5.58,
+          "prevPresences": 0,
+          "prevScore": 0,
+          "deltaPresences": 1,
+          "deltaScore": 5.58,
+          "isNew": true,
+          "sources": [
+            "2026-09-20-firenze-ranked-cup"
+          ]
+        },
+        {
+          "comboKey": "std|Wizard Rod|9-60|Ball",
+          "label": "Wizard Rod 9-60 Ball",
+          "generation": "UX",
+          "build": {
+            "kind": "standard",
+            "generation": "UX",
+            "blade": "Wizard Rod",
             "ratchet": "9-60",
-            "bit": "Kick"
+            "bit": "Ball"
           },
           "wins": 0,
           "presences": 1,
@@ -39641,15 +39641,15 @@
           ]
         },
         {
-          "comboKey": "std|Wizard Rod|9-60|Ball",
-          "label": "Wizard Rod 9-60 Ball",
+          "comboKey": "std|Wyvern Hover|9-60|Kick",
+          "label": "Wyvern Hover 9-60 Kick",
           "generation": "UX",
           "build": {
             "kind": "standard",
             "generation": "UX",
-            "blade": "Wizard Rod",
+            "blade": "Wyvern Hover",
             "ratchet": "9-60",
-            "bit": "Ball"
+            "bit": "Kick"
           },
           "wins": 0,
           "presences": 1,
@@ -39762,7 +39762,7 @@
           },
           {
             "partType": "blade",
-            "name": "Hover Wyvern",
+            "name": "Wyvern Hover",
             "generation": "UX",
             "presences": 2,
             "tournaments": 2,

@@ -22,7 +22,8 @@ import {
 import { buildData, todayRome } from "../pipeline/build-data";
 import { Catalog } from "../pipeline/catalog";
 import { PART_TYPES, viewKey, type Aggregates, type PartType } from "../schema/types";
-import { PART_LABELS, bladeEmbed, metaEmbed, partsEmbed, weeklyEmbed } from "./embeds";
+import { Images } from "../lib/images";
+import { PART_LABELS, bladeEmbed, metaEmbed, partsEmbed, podiumCards, weeklyEmbed } from "./embeds";
 
 const env = (name: string, fallback = "") => process.env[name]?.trim() || fallback;
 const cfg = {
@@ -39,6 +40,7 @@ const cfg = {
 if (!cfg.token) throw new Error("Manca DISCORD_TOKEN");
 
 let agg: Aggregates;
+const images = Images.load();
 const blades = (() => {
   const c = Catalog.load();
   return [...new Set([...c.blades.values()].map((b) => b.name))].sort();
@@ -85,19 +87,20 @@ async function publishWeekly(): Promise<string> {
   rebuild();
   if (agg.demo) return "⏸️ Snapshot di ESEMPIO (data/raw è vuota): post settimanale non pubblicato.";
   const week = isoWeek();
-  const embed = weeklyEmbed(agg, view(30), Number(week.slice(-2)));
+  const v30 = view(30);
+  const embeds = [weeklyEmbed(agg, v30, Number(week.slice(-2)), images), ...(v30.totals.tournaments >= 2 ? podiumCards(v30, images) : [])];
   const threadName = `Meta ${agg.asOf.slice(8, 10)}/${agg.asOf.slice(5, 7)} – parliamone`;
 
   let channelId: string;
   let messageId: string;
   if (cfg.webhookUrl) {
     const webhook = new WebhookClient({ url: cfg.webhookUrl });
-    const msg = await webhook.send({ username: "Mecha Analyst", embeds: [embed] });
+    const msg = await webhook.send({ username: "Mecha Analyst", embeds });
     channelId = msg.channel_id;
     messageId = msg.id;
   } else {
     const channel = (await client.channels.fetch(cfg.channelId)) as TextChannel;
-    const msg = await channel.send({ embeds: [embed] });
+    const msg = await channel.send({ embeds });
     channelId = channel.id;
     messageId = msg.id;
   }
@@ -175,19 +178,21 @@ async function handle(i: ChatInputCommandInteraction) {
   const window = i.options.getInteger("finestra") ?? (i.commandName === "combo" ? 90 : 30);
   if (i.commandName === "meta") {
     const v = view(window, i.options.getBoolean("solo_ranked") ?? false, i.options.getInteger("giocatori_min") ?? 0);
-    return i.reply({ embeds: [metaEmbed(agg, v)] });
+    return i.reply({ embeds: [metaEmbed(agg, v, images)] });
   }
   if (i.commandName === "parti") {
-    return i.reply({ embeds: [partsEmbed(agg, view(window), i.options.getString("tipo", true) as PartType)] });
+    return i.reply({ embeds: [partsEmbed(agg, view(window), i.options.getString("tipo", true) as PartType, images)] });
   }
   if (i.commandName === "combo") {
-    return i.reply({ embeds: [bladeEmbed(agg, view(window), i.options.getString("blade", true))] });
+    return i.reply({ embeds: [bladeEmbed(agg, view(window), i.options.getString("blade", true), images)] });
   }
   if (i.commandName === "meta-aggiorna") {
     await i.deferReply({ ephemeral: true });
     if (i.options.getBoolean("pubblica")) return i.editReply(await publishWeekly());
     rebuild();
-    return i.editReply({ content: `Anteprima (snapshot ${agg.asOf}${agg.demo ? ", DATI DI ESEMPIO" : ""}):`, embeds: [weeklyEmbed(agg, view(30), Number(isoWeek().slice(-2)))] });
+    const v30 = view(30);
+    const embeds = [weeklyEmbed(agg, v30, Number(isoWeek().slice(-2)), images), ...(v30.totals.tournaments >= 2 ? podiumCards(v30, images) : [])];
+    return i.editReply({ content: `Anteprima (snapshot ${agg.asOf}${agg.demo ? ", DATI DI ESEMPIO" : ""}):`, embeds });
   }
 }
 

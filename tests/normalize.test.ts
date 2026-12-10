@@ -17,7 +17,8 @@ describe("Catalog", () => {
     expect(catalog.blades.get(normKey("shark-scale"))?.name).toBe("Shark Scale");
     expect(catalog.blades.get(normKey("Sword Dran"))?.name).toBe("Dran Sword");
     expect(catalog.blades.get(normKey("Colbalt Dragoon"))?.name).toBe("Cobalt Dragoon");
-    expect(catalog.blades.get(normKey("WyvernHover"))?.name).toBe("Hover Wyvern");
+    expect(catalog.blades.get(normKey("HoverWyvern"))?.name).toBe("Wyvern Hover");
+    expect(catalog.blades.get(normKey("Gill Shark"))?.name).toBe("Shark Gill");
   });
 
   it("risolve bit abbreviate solo tramite alias espliciti", () => {
