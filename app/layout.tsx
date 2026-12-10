@@ -19,6 +19,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="text-zinc-300 hover:text-white">
               Meta
             </Link>
+            <Link href="/wbo" className="text-zinc-300 hover:text-white">
+              Classifica WBO
+            </Link>
             <Link href="/qualita" className="text-zinc-300 hover:text-white">
               Qualità dati
             </Link>

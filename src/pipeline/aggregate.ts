@@ -179,6 +179,7 @@ export function buildAggregates(ds: Dataset, bladeGen: Map<string, Generation>, 
         }
   return {
     schemaVersion: SCHEMA_VERSION,
+    wboUsage: null,
     asOf: ds.asOf,
     demo,
     scoring: { placementWeights: PLACEMENT_WEIGHTS, formula: SCORING_FORMULA },

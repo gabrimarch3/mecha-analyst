@@ -172,6 +172,8 @@ export interface AggregateView {
 
 export interface Aggregates {
   schemaVersion: number;
+  /** Classifica WBO Leagues (snapshot settimanali dei totali), se presente in data/raw/wbo-usage. */
+  wboUsage: import("../pipeline/usage").UsageReport | null;
   asOf: string;
   /** true se generato dalle fixture di esempio (data/raw vuota): il bot non pubblica. */
   demo: boolean;

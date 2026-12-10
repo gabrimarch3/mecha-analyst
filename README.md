@@ -29,10 +29,24 @@ data/catalog/aliases.json                                        └──► we
 | `npm run build:data` | Genera lo snapshot in `data/out/` (`-- --as-of 2026-12-10` per una data precisa) |
 | `npm run review:apply` | Rilegge gli alias, riprocessa e mostra cosa è stato risolto |
 | `npm run catalog:images -- --dir <clone>` | Aggiorna il manifest delle immagini delle parti |
+| `npm run ingest:wbo-usage -- --from-file <pagina>` | Importa la classifica WBO Leagues salvata dal browser (fonte principale) |
 | `npm run ingest:wbo-thread` | **Solo in locale.** Scarica i post nuovi del megathread WBO (Discourse, topic 14286) in `data/raw/wbo-thread/` — vedi sotto |
 | `npm test` | Test Vitest |
 | `npm run build` | Build della pagina web Next.js |
 | `npm run bot` | Avvia il bot Discord |
+
+## Classifica WBO Leagues (una volta a settimana, dal browser)
+
+La fonte principale del bot. La pagina https://leagues.worldbeyblade.org/winning-combos/x contiene, oltre alle
+righe visibili, la classifica completa (tutte le combo con le parti separate).
+
+1. Apri la pagina in Chrome e aspetta di vedere la tabella (se compare la verifica di Cloudflare, completala tu).
+2. Salva con Ctrl/Cmd+S → "Pagina web, completa".
+3. `npm run ingest:wbo-usage -- --from-file ~/Downloads/Winning_Combo_Usage_-_X_Format.htm`
+4. `git add data/raw/wbo-usage && git commit -m "WBO <data>" && git push` → Dokploy aggiorna il bot.
+
+Sono totali di sempre: il bot calcola i nuovi podi della settimana confrontando l'ultimo salvataggio con il precedente.
+Salvalo ogni lunedì prima delle 19:37 per avere il trend nel post settimanale.
 
 ## Megathread WBO (solo in locale)
 

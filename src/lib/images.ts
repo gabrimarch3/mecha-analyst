@@ -51,7 +51,8 @@ export class Images {
   }
 
   bit(name: string): string | null {
-    return this.url(this.m?.bits[normKey(name)]);
+    // La WBO scrive "Disk", il database immagini "Disc"
+    return this.url(this.m?.bits[normKey(name)] ?? this.m?.bits[normKey(name.replace(/disk/i, "Disc"))]);
   }
 
   generation(gen: Generation): string | null {

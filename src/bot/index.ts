@@ -24,6 +24,8 @@ import { Catalog } from "../pipeline/catalog";
 import { PART_TYPES, viewKey, type Aggregates, type PartType } from "../schema/types";
 import { Images } from "../lib/images";
 import { PART_LABELS, bladeEmbed, metaEmbed, partsEmbed, podiumCards, weeklyEmbed } from "./embeds";
+import { USAGE_PART_LABELS, usageBladeEmbed, usageCards, usageMetaEmbed, usagePartsEmbed, usageWeeklyEmbed } from "./usage-embeds";
+import type { UsagePartType } from "../ingest/wbo-usage-core";
 
 const env = (name: string, fallback = "") => process.env[name]?.trim() || fallback;
 const cfg = {
@@ -83,12 +85,21 @@ function isoWeek(date = new Date()): string {
 // ---------- Post settimanale ----------
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
+/** Contenuto del post settimanale: classifica WBO se c'è, altrimenti tornei caricati (mai dati di esempio). */
+function weeklyContent(): { embeds: import("discord.js").EmbedBuilder[] } | null {
+  const seed = Number(isoWeek().slice(-2));
+  if (agg.wboUsage) return { embeds: [usageWeeklyEmbed(agg.wboUsage, seed, images), ...usageCards(agg.wboUsage, images)] };
+  if (agg.demo) return null;
+  const v30 = view(30);
+  return { embeds: [weeklyEmbed(agg, v30, seed, images), ...(v30.totals.tournaments >= 2 ? podiumCards(v30, images) : [])] };
+}
+
 async function publishWeekly(): Promise<string> {
   rebuild();
-  if (agg.demo) return "⏸️ Snapshot di ESEMPIO (data/raw è vuota): post settimanale non pubblicato.";
+  const content = weeklyContent();
+  if (!content) return "⏸️ Ci sono solo dati di ESEMPIO: post settimanale non pubblicato.";
   const week = isoWeek();
-  const v30 = view(30);
-  const embeds = [weeklyEmbed(agg, v30, Number(week.slice(-2)), images), ...(v30.totals.tournaments >= 2 ? podiumCards(v30, images) : [])];
+  const embeds = content.embeds;
   const threadName = `Meta ${agg.asOf.slice(8, 10)}/${agg.asOf.slice(5, 7)} – parliamone`;
 
   let channelId: string;
@@ -136,11 +147,28 @@ const windowOption = {
   choices: [30, 60, 90].map((d) => ({ name: `${d} giorni`, value: d })),
 } as const;
 
+const sourceOption = {
+  name: "fonte",
+  description: "Classifica WBO (default se disponibile) o tornei caricati a mano",
+  type: ApplicationCommandOptionType.String,
+  required: false,
+  choices: [
+    { name: "Classifica WBO", value: "wbo" },
+    { name: "Tornei caricati", value: "tornei" },
+  ],
+} as const;
+
+const ALL_PART_CHOICES: { name: string; value: string }[] = [
+  ...PART_TYPES.map((t) => ({ name: PART_LABELS[t], value: t })),
+  { name: USAGE_PART_LABELS.overBlade, value: "overBlade" },
+];
+
 const commands = [
   {
     name: "meta",
     description: "Le combo Beyblade X più presenti sul podio",
     options: [
+      sourceOption,
       windowOption,
       { name: "solo_ranked", description: "Solo tornei ranked", type: ApplicationCommandOptionType.Boolean, required: false },
       {
@@ -156,14 +184,15 @@ const commands = [
     name: "parti",
     description: "Le singole parti più presenti sul podio",
     options: [
-      { name: "tipo", description: "Tipo di parte", type: ApplicationCommandOptionType.String, required: true, choices: PART_TYPES.map((t) => ({ name: PART_LABELS[t], value: t })) },
+      { name: "tipo", description: "Tipo di parte", type: ApplicationCommandOptionType.String, required: true, choices: ALL_PART_CHOICES },
+      sourceOption,
       windowOption,
     ],
   },
   {
     name: "combo",
     description: "Le configurazioni di una blade arrivate sul podio",
-    options: [{ name: "blade", description: "Es. Wizard Rod", type: ApplicationCommandOptionType.String, required: true, autocomplete: true }, windowOption],
+    options: [{ name: "blade", description: "Es. Wizard Rod", type: ApplicationCommandOptionType.String, required: true, autocomplete: true }, sourceOption, windowOption],
   },
   {
     name: "meta-aggiorna",
@@ -176,6 +205,20 @@ const commands = [
 
 async function handle(i: ChatInputCommandInteraction) {
   const window = i.options.getInteger("finestra") ?? (i.commandName === "combo" ? 90 : 30);
+  const useWbo = Boolean(agg.wboUsage) && (i.options.getString("fonte") ?? "wbo") === "wbo";
+  if (useWbo && agg.wboUsage) {
+    const u = agg.wboUsage;
+    if (i.commandName === "meta") return i.reply({ embeds: [usageMetaEmbed(u, images)] });
+    if (i.commandName === "parti") {
+      const t = i.options.getString("tipo", true);
+      const type = (t === "mainBlade" ? "blade" : t) as UsagePartType;
+      return i.reply({ embeds: [usagePartsEmbed(u, type, images)] });
+    }
+    if (i.commandName === "combo") return i.reply({ embeds: [usageBladeEmbed(u, i.options.getString("blade", true), images)] });
+  }
+  if (i.commandName === "parti" && i.options.getString("tipo", true) === "overBlade") {
+    return i.reply({ content: "L'over blade è disponibile solo con la classifica WBO.", ephemeral: true });
+  }
   if (i.commandName === "meta") {
     const v = view(window, i.options.getBoolean("solo_ranked") ?? false, i.options.getInteger("giocatori_min") ?? 0);
     return i.reply({ embeds: [metaEmbed(agg, v, images)] });
@@ -190,9 +233,10 @@ async function handle(i: ChatInputCommandInteraction) {
     await i.deferReply({ ephemeral: true });
     if (i.options.getBoolean("pubblica")) return i.editReply(await publishWeekly());
     rebuild();
-    const v30 = view(30);
-    const embeds = [weeklyEmbed(agg, v30, Number(isoWeek().slice(-2)), images), ...(v30.totals.tournaments >= 2 ? podiumCards(v30, images) : [])];
-    return i.editReply({ content: `Anteprima (snapshot ${agg.asOf}${agg.demo ? ", DATI DI ESEMPIO" : ""}):`, embeds });
+    const content = weeklyContent();
+    const fallback = { embeds: [weeklyEmbed(agg, view(30), Number(isoWeek().slice(-2)), images)] };
+    const label = agg.wboUsage ? `classifica WBO del ${agg.wboUsage.latest.capturedOn}` : `snapshot ${agg.asOf}${agg.demo ? ", DATI DI ESEMPIO: non verrà pubblicato" : ""}`;
+    return i.editReply({ content: `Anteprima (${label}):`, embeds: (content ?? fallback).embeds });
   }
 }
 
@@ -201,7 +245,8 @@ client.on(Events.InteractionCreate, async (i) => {
     if (i.isAutocomplete() && i.commandName === "combo") {
       const q = i.options.getFocused().toLowerCase();
       const cx = [...new Set(view(90).combos.filter((c) => c.build.kind === "cx").map((c) => (c.build.kind === "cx" ? `${c.build.lockChip} ${c.build.mainBlade}` : "")))];
-      return i.respond([...blades, ...cx].filter((b) => b.toLowerCase().includes(q)).slice(0, 25).map((b) => ({ name: b, value: b })));
+      const wbo = agg.wboUsage ? agg.wboUsage.parts.blade.map((p) => p.name) : [];
+      return i.respond([...new Set([...wbo, ...blades, ...cx])].filter((b) => b.toLowerCase().includes(q)).slice(0, 25).map((b) => ({ name: b, value: b })));
     }
     if (i.isChatInputCommand()) await handle(i);
   } catch (e) {

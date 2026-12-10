@@ -1,5 +1,3109 @@
 {
   "schemaVersion": 1,
+  "wboUsage": {
+    "source": "https://leagues.worldbeyblade.org/winning-combos/x",
+    "latest": {
+      "capturedOn": "2026-12-10",
+      "totals": {
+        "usages": 11425,
+        "uniqueCombos": 2161,
+        "bladers": 1736
+      }
+    },
+    "previous": null,
+    "newUsages": null,
+    "snapshots": [
+      "2026-12-10"
+    ],
+    "combos": [
+      {
+        "combo": "WizardRod 1-60H",
+        "label": "Wizard Rod 1-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Hexa"
+        },
+        "total": 1180,
+        "delta": null,
+        "share": 0.1033,
+        "deltaShare": null,
+        "events": 772
+      },
+      {
+        "combo": "SharkScale 1-70LR",
+        "label": "Shark Scale 1-70 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Low Rush"
+        },
+        "total": 385,
+        "delta": null,
+        "share": 0.0337,
+        "deltaShare": null,
+        "events": 329
+      },
+      {
+        "combo": "WizardRod 1-60FB",
+        "label": "Wizard Rod 1-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Free Ball"
+        },
+        "total": 305,
+        "delta": null,
+        "share": 0.0267,
+        "deltaShare": null,
+        "events": 262
+      },
+      {
+        "combo": "CobaltDragoon 9-60E",
+        "label": "Cobalt Dragoon 9-60 Elevate",
+        "generation": "BX",
+        "parts": {
+          "blade": "CobaltDragoon",
+          "ratchet": "9-60",
+          "bit": "Elevate"
+        },
+        "total": 252,
+        "delta": null,
+        "share": 0.0221,
+        "deltaShare": null,
+        "events": 229
+      },
+      {
+        "combo": "GloryValkyrie K",
+        "label": "Glory Valkyrie Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Kick"
+        },
+        "total": 230,
+        "delta": null,
+        "share": 0.0201,
+        "deltaShare": null,
+        "events": 194
+      },
+      {
+        "combo": "AeroPegasus 1-50R",
+        "label": "Aero Pegasus 1-50 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-50",
+          "bit": "Rush"
+        },
+        "total": 217,
+        "delta": null,
+        "share": 0.019,
+        "deltaShare": null,
+        "events": 193
+      },
+      {
+        "combo": "SharkScale 3-60Nr",
+        "label": "Shark Scale 3-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Narrow"
+        },
+        "total": 202,
+        "delta": null,
+        "share": 0.0177,
+        "deltaShare": null,
+        "events": 162
+      },
+      {
+        "combo": "CobaltDragoon 5-60E",
+        "label": "Cobalt Dragoon 5-60 Elevate",
+        "generation": "BX",
+        "parts": {
+          "blade": "CobaltDragoon",
+          "ratchet": "5-60",
+          "bit": "Elevate"
+        },
+        "total": 185,
+        "delta": null,
+        "share": 0.0162,
+        "deltaShare": null,
+        "events": 170
+      },
+      {
+        "combo": "SilverWolf 9-60FB",
+        "label": "Silver Wolf 9-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SilverWolf",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 182,
+        "delta": null,
+        "share": 0.0159,
+        "deltaShare": null,
+        "events": 168
+      },
+      {
+        "combo": "SharkScale 3-60LR",
+        "label": "Shark Scale 3-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Low Rush"
+        },
+        "total": 176,
+        "delta": null,
+        "share": 0.0154,
+        "deltaShare": null,
+        "events": 157
+      },
+      {
+        "combo": "MeteorDragoon 7-60L",
+        "label": "Meteor Dragoon 7-60 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "MeteorDragoon",
+          "ratchet": "7-60",
+          "bit": "Level"
+        },
+        "total": 168,
+        "delta": null,
+        "share": 0.0147,
+        "deltaShare": null,
+        "events": 152
+      },
+      {
+        "combo": "AeroPegasus 1-60R",
+        "label": "Aero Pegasus 1-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-60",
+          "bit": "Rush"
+        },
+        "total": 158,
+        "delta": null,
+        "share": 0.0138,
+        "deltaShare": null,
+        "events": 141
+      },
+      {
+        "combo": "SharkScale 9-60FB",
+        "label": "Shark Scale 9-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 136,
+        "delta": null,
+        "share": 0.0119,
+        "deltaShare": null,
+        "events": 125
+      },
+      {
+        "combo": "WizardRod 9-60FB",
+        "label": "Wizard Rod 9-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 127,
+        "delta": null,
+        "share": 0.0111,
+        "deltaShare": null,
+        "events": 124
+      },
+      {
+        "combo": "WizardRod 1-60Nr",
+        "label": "Wizard Rod 1-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Narrow"
+        },
+        "total": 120,
+        "delta": null,
+        "share": 0.0105,
+        "deltaShare": null,
+        "events": 107
+      },
+      {
+        "combo": "WyvernHover 9-60K",
+        "label": "Wyvern Hover 9-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 111,
+        "delta": null,
+        "share": 0.0097,
+        "deltaShare": null,
+        "events": 107
+      },
+      {
+        "combo": "GloryValkyrie R",
+        "label": "Glory Valkyrie Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Rush"
+        },
+        "total": 110,
+        "delta": null,
+        "share": 0.0096,
+        "deltaShare": null,
+        "events": 100
+      },
+      {
+        "combo": "GloryValkyrie LR",
+        "label": "Glory Valkyrie Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Low Rush"
+        },
+        "total": 104,
+        "delta": null,
+        "share": 0.0091,
+        "deltaShare": null,
+        "events": 80
+      },
+      {
+        "combo": "SharkScale 3-60R",
+        "label": "Shark Scale 3-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Rush"
+        },
+        "total": 90,
+        "delta": null,
+        "share": 0.0079,
+        "deltaShare": null,
+        "events": 81
+      },
+      {
+        "combo": "SharkScale 1-60R",
+        "label": "Shark Scale 1-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Rush"
+        },
+        "total": 88,
+        "delta": null,
+        "share": 0.0077,
+        "deltaShare": null,
+        "events": 76
+      },
+      {
+        "combo": "SharkScale 1-60LR",
+        "label": "Shark Scale 1-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Low Rush"
+        },
+        "total": 87,
+        "delta": null,
+        "share": 0.0076,
+        "deltaShare": null,
+        "events": 86
+      },
+      {
+        "combo": "SharkScale 3-60FB",
+        "label": "Shark Scale 3-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Free Ball"
+        },
+        "total": 85,
+        "delta": null,
+        "share": 0.0074,
+        "deltaShare": null,
+        "events": 84
+      },
+      {
+        "combo": "MeteorDragoon 9-60E",
+        "label": "Meteor Dragoon 9-60 Elevate",
+        "generation": "UX",
+        "parts": {
+          "blade": "MeteorDragoon",
+          "ratchet": "9-60",
+          "bit": "Elevate"
+        },
+        "total": 81,
+        "delta": null,
+        "share": 0.0071,
+        "deltaShare": null,
+        "events": 78
+      },
+      {
+        "combo": "MeteorDragoon 7-70L",
+        "label": "Meteor Dragoon 7-70 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "MeteorDragoon",
+          "ratchet": "7-70",
+          "bit": "Level"
+        },
+        "total": 79,
+        "delta": null,
+        "share": 0.0069,
+        "deltaShare": null,
+        "events": 77
+      },
+      {
+        "combo": "SharkScale 9-60Nr",
+        "label": "Shark Scale 9-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "9-60",
+          "bit": "Narrow"
+        },
+        "total": 78,
+        "delta": null,
+        "share": 0.0068,
+        "deltaShare": null,
+        "events": 73
+      },
+      {
+        "combo": "SharkScale 7-60R",
+        "label": "Shark Scale 7-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "7-60",
+          "bit": "Rush"
+        },
+        "total": 74,
+        "delta": null,
+        "share": 0.0065,
+        "deltaShare": null,
+        "events": 73
+      },
+      {
+        "combo": "SharkScale 1-50LR",
+        "label": "Shark Scale 1-50 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-50",
+          "bit": "Low Rush"
+        },
+        "total": 72,
+        "delta": null,
+        "share": 0.0063,
+        "deltaShare": null,
+        "events": 69
+      },
+      {
+        "combo": "AeroPegasus 7-60R",
+        "label": "Aero Pegasus 7-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "7-60",
+          "bit": "Rush"
+        },
+        "total": 68,
+        "delta": null,
+        "share": 0.006,
+        "deltaShare": null,
+        "events": 65
+      },
+      {
+        "combo": "WizardRod 6-60H",
+        "label": "Wizard Rod 6-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "6-60",
+          "bit": "Hexa"
+        },
+        "total": 62,
+        "delta": null,
+        "share": 0.0054,
+        "deltaShare": null,
+        "events": 53
+      },
+      {
+        "combo": "BulletGriffon J",
+        "label": "Bullet Griffon Jolt",
+        "generation": "UX",
+        "parts": {
+          "blade": "BulletGriffon",
+          "bit": "Jolt"
+        },
+        "total": 60,
+        "delta": null,
+        "share": 0.0053,
+        "deltaShare": null,
+        "events": 58
+      },
+      {
+        "combo": "SharkScale 1-60FB",
+        "label": "Shark Scale 1-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Free Ball"
+        },
+        "total": 57,
+        "delta": null,
+        "share": 0.005,
+        "deltaShare": null,
+        "events": 56
+      },
+      {
+        "combo": "BulletGriffon H",
+        "label": "Bullet Griffon Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "BulletGriffon",
+          "bit": "Hexa"
+        },
+        "total": 53,
+        "delta": null,
+        "share": 0.0046,
+        "deltaShare": null,
+        "events": 50
+      },
+      {
+        "combo": "SharkScale 1-60Nr",
+        "label": "Shark Scale 1-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Narrow"
+        },
+        "total": 52,
+        "delta": null,
+        "share": 0.0046,
+        "deltaShare": null,
+        "events": 48
+      },
+      {
+        "combo": "SiegSuperion 9-60K",
+        "label": "Sieg Superion 9-60 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 46,
+        "delta": null,
+        "share": 0.004,
+        "deltaShare": null,
+        "events": 45
+      },
+      {
+        "combo": "WyvernHover 9-60R",
+        "label": "Wyvern Hover 9-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "9-60",
+          "bit": "Rush"
+        },
+        "total": 43,
+        "delta": null,
+        "share": 0.0038,
+        "deltaShare": null,
+        "events": 43
+      },
+      {
+        "combo": "AeroPegasus 1-70R",
+        "label": "Aero Pegasus 1-70 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-70",
+          "bit": "Rush"
+        },
+        "total": 42,
+        "delta": null,
+        "share": 0.0037,
+        "deltaShare": null,
+        "events": 41
+      },
+      {
+        "combo": "PhoenixWing 7-60R",
+        "label": "Phoenix Wing 7-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "7-60",
+          "bit": "Rush"
+        },
+        "total": 41,
+        "delta": null,
+        "share": 0.0036,
+        "deltaShare": null,
+        "events": 40
+      },
+      {
+        "combo": "SharkScale 1-50R",
+        "label": "Shark Scale 1-50 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-50",
+          "bit": "Rush"
+        },
+        "total": 41,
+        "delta": null,
+        "share": 0.0036,
+        "deltaShare": null,
+        "events": 40
+      },
+      {
+        "combo": "HellsNether FB",
+        "label": "Hells Nether Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Free Ball"
+        },
+        "total": 40,
+        "delta": null,
+        "share": 0.0035,
+        "deltaShare": null,
+        "events": 39
+      },
+      {
+        "combo": "PhoenixWing 3-60R",
+        "label": "Phoenix Wing 3-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "3-60",
+          "bit": "Rush"
+        },
+        "total": 39,
+        "delta": null,
+        "share": 0.0034,
+        "deltaShare": null,
+        "events": 39
+      },
+      {
+        "combo": "SharkScale 4-50LR",
+        "label": "Shark Scale 4-50 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "4-50",
+          "bit": "Low Rush"
+        },
+        "total": 39,
+        "delta": null,
+        "share": 0.0034,
+        "deltaShare": null,
+        "events": 35
+      },
+      {
+        "combo": "PhoenixWing 3-60LR",
+        "label": "Phoenix Wing 3-60 Low Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "3-60",
+          "bit": "Low Rush"
+        },
+        "total": 38,
+        "delta": null,
+        "share": 0.0033,
+        "deltaShare": null,
+        "events": 37
+      },
+      {
+        "combo": "WizardRod 9-60B",
+        "label": "Wizard Rod 9-60 Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "9-60",
+          "bit": "Ball"
+        },
+        "total": 34,
+        "delta": null,
+        "share": 0.003,
+        "deltaShare": null,
+        "events": 34
+      },
+      {
+        "combo": "WizardRod 9-60H",
+        "label": "Wizard Rod 9-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "9-60",
+          "bit": "Hexa"
+        },
+        "total": 34,
+        "delta": null,
+        "share": 0.003,
+        "deltaShare": null,
+        "events": 34
+      },
+      {
+        "combo": "AeroPegasus 1-80R",
+        "label": "Aero Pegasus 1-80 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-80",
+          "bit": "Rush"
+        },
+        "total": 33,
+        "delta": null,
+        "share": 0.0029,
+        "deltaShare": null,
+        "events": 32
+      },
+      {
+        "combo": "AeroPegasus 1-50K",
+        "label": "Aero Pegasus 1-50 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-50",
+          "bit": "Kick"
+        },
+        "total": 31,
+        "delta": null,
+        "share": 0.0027,
+        "deltaShare": null,
+        "events": 31
+      },
+      {
+        "combo": "AeroPegasus 1-70LR",
+        "label": "Aero Pegasus 1-70 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-70",
+          "bit": "Low Rush"
+        },
+        "total": 31,
+        "delta": null,
+        "share": 0.0027,
+        "deltaShare": null,
+        "events": 31
+      },
+      {
+        "combo": "HellsNether L",
+        "label": "Hells Nether Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Level"
+        },
+        "total": 31,
+        "delta": null,
+        "share": 0.0027,
+        "deltaShare": null,
+        "events": 30
+      },
+      {
+        "combo": "AeroPegasus 1-60LR",
+        "label": "Aero Pegasus 1-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-60",
+          "bit": "Low Rush"
+        },
+        "total": 30,
+        "delta": null,
+        "share": 0.0026,
+        "deltaShare": null,
+        "events": 30
+      },
+      {
+        "combo": "HellsNether Nr",
+        "label": "Hells Nether Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Narrow"
+        },
+        "total": 30,
+        "delta": null,
+        "share": 0.0026,
+        "deltaShare": null,
+        "events": 30
+      },
+      {
+        "combo": "SharkScale 9-60R",
+        "label": "Shark Scale 9-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "9-60",
+          "bit": "Rush"
+        },
+        "total": 30,
+        "delta": null,
+        "share": 0.0026,
+        "deltaShare": null,
+        "events": 26
+      },
+      {
+        "combo": "AeroPegasus 3-60R",
+        "label": "Aero Pegasus 3-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "3-60",
+          "bit": "Rush"
+        },
+        "total": 29,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 29
+      },
+      {
+        "combo": "GolemRock 9-60FB",
+        "label": "Golem Rock 9-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "GolemRock",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 29,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 26
+      },
+      {
+        "combo": "HellsNether K",
+        "label": "Hells Nether Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Kick"
+        },
+        "total": 29,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 28
+      },
+      {
+        "combo": "PhoenixWing 1-60R",
+        "label": "Phoenix Wing 1-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "1-60",
+          "bit": "Rush"
+        },
+        "total": 29,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 29
+      },
+      {
+        "combo": "SharkScale 9-60LR",
+        "label": "Shark Scale 9-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "9-60",
+          "bit": "Low Rush"
+        },
+        "total": 29,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 29
+      },
+      {
+        "combo": "AeroPegasus 1-50LR",
+        "label": "Aero Pegasus 1-50 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-50",
+          "bit": "Low Rush"
+        },
+        "total": 28,
+        "delta": null,
+        "share": 0.0025,
+        "deltaShare": null,
+        "events": 28
+      },
+      {
+        "combo": "SiegSuperion 1-60H",
+        "label": "Sieg Superion 1-60 Hexa",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "1-60",
+          "bit": "Hexa"
+        },
+        "total": 27,
+        "delta": null,
+        "share": 0.0024,
+        "deltaShare": null,
+        "events": 25
+      },
+      {
+        "combo": "WizardRod 1-70H",
+        "label": "Wizard Rod 1-70 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-70",
+          "bit": "Hexa"
+        },
+        "total": 27,
+        "delta": null,
+        "share": 0.0024,
+        "deltaShare": null,
+        "events": 25
+      },
+      {
+        "combo": "WyvernHover 1-60R",
+        "label": "Wyvern Hover 1-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "1-60",
+          "bit": "Rush"
+        },
+        "total": 27,
+        "delta": null,
+        "share": 0.0024,
+        "deltaShare": null,
+        "events": 27
+      },
+      {
+        "combo": "GloryValkyrie L",
+        "label": "Glory Valkyrie Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Level"
+        },
+        "total": 25,
+        "delta": null,
+        "share": 0.0022,
+        "deltaShare": null,
+        "events": 24
+      },
+      {
+        "combo": "SharkScale 1-70R",
+        "label": "Shark Scale 1-70 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Rush"
+        },
+        "total": 25,
+        "delta": null,
+        "share": 0.0022,
+        "deltaShare": null,
+        "events": 24
+      },
+      {
+        "combo": "SilverWolf 9-70FB",
+        "label": "Silver Wolf 9-70 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SilverWolf",
+          "ratchet": "9-70",
+          "bit": "Free Ball"
+        },
+        "total": 25,
+        "delta": null,
+        "share": 0.0022,
+        "deltaShare": null,
+        "events": 25
+      },
+      {
+        "combo": "WizardRod 9-60Nr",
+        "label": "Wizard Rod 9-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "9-60",
+          "bit": "Narrow"
+        },
+        "total": 25,
+        "delta": null,
+        "share": 0.0022,
+        "deltaShare": null,
+        "events": 24
+      },
+      {
+        "combo": "AeroPegasus 1-70K",
+        "label": "Aero Pegasus 1-70 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-70",
+          "bit": "Kick"
+        },
+        "total": 24,
+        "delta": null,
+        "share": 0.0021,
+        "deltaShare": null,
+        "events": 24
+      },
+      {
+        "combo": "BisonValor FB",
+        "label": "Bison Valor Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "BisonValor",
+          "bit": "Free Ball"
+        },
+        "total": 24,
+        "delta": null,
+        "share": 0.0021,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "DranStrike 3-60LR",
+        "label": "Dran Strike 3-60 Low Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "3-60",
+          "bit": "Low Rush"
+        },
+        "total": 24,
+        "delta": null,
+        "share": 0.0021,
+        "deltaShare": null,
+        "events": 23
+      },
+      {
+        "combo": "DranStrike 9-60K",
+        "label": "Dran Strike 9-60 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 24,
+        "delta": null,
+        "share": 0.0021,
+        "deltaShare": null,
+        "events": 24
+      },
+      {
+        "combo": "WyvernHover 1-60K",
+        "label": "Wyvern Hover 1-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "1-60",
+          "bit": "Kick"
+        },
+        "total": 24,
+        "delta": null,
+        "share": 0.0021,
+        "deltaShare": null,
+        "events": 23
+      },
+      {
+        "combo": "SharkScale 1-50FB",
+        "label": "Shark Scale 1-50 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-50",
+          "bit": "Free Ball"
+        },
+        "total": 23,
+        "delta": null,
+        "share": 0.002,
+        "deltaShare": null,
+        "events": 23
+      },
+      {
+        "combo": "SharkScale 1-60K",
+        "label": "Shark Scale 1-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Kick"
+        },
+        "total": 23,
+        "delta": null,
+        "share": 0.002,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "SharkScale 7-60LR",
+        "label": "Shark Scale 7-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "7-60",
+          "bit": "Low Rush"
+        },
+        "total": 23,
+        "delta": null,
+        "share": 0.002,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "SilverWolf 9-60B",
+        "label": "Silver Wolf 9-60 Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SilverWolf",
+          "ratchet": "9-60",
+          "bit": "Ball"
+        },
+        "total": 23,
+        "delta": null,
+        "share": 0.002,
+        "deltaShare": null,
+        "events": 23
+      },
+      {
+        "combo": "ClockMirage 7-55LO",
+        "label": "Clock Mirage 7-55 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "ClockMirage",
+          "ratchet": "7-55",
+          "bit": "Low Orb"
+        },
+        "total": 22,
+        "delta": null,
+        "share": 0.0019,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "DranStrike 3-60K",
+        "label": "Dran Strike 3-60 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "3-60",
+          "bit": "Kick"
+        },
+        "total": 22,
+        "delta": null,
+        "share": 0.0019,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "EmperorBlast H9-60K",
+        "label": "Emperor Blast Heavy 9-60 Kick",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Emperor",
+          "blade": "Blast",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 22,
+        "delta": null,
+        "share": 0.0019,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "WizardRod 3-60H",
+        "label": "Wizard Rod 3-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "3-60",
+          "bit": "Hexa"
+        },
+        "total": 22,
+        "delta": null,
+        "share": 0.0019,
+        "deltaShare": null,
+        "events": 22
+      },
+      {
+        "combo": "AeroPegasus 1-60K",
+        "label": "Aero Pegasus 1-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "1-60",
+          "bit": "Kick"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "ClockMirage 4-55LO",
+        "label": "Clock Mirage 4-55 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "ClockMirage",
+          "ratchet": "4-55",
+          "bit": "Low Orb"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 21
+      },
+      {
+        "combo": "SharkScale 3-60J",
+        "label": "Shark Scale 3-60 Jolt",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Jolt"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "SharkScale 3-60K",
+        "label": "Shark Scale 3-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Kick"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 21
+      },
+      {
+        "combo": "SiegSuperion 7-60K",
+        "label": "Sieg Superion 7-60 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "7-60",
+          "bit": "Kick"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 21
+      },
+      {
+        "combo": "WyvernHover 9-60J",
+        "label": "Wyvern Hover 9-60 Jolt",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "9-60",
+          "bit": "Jolt"
+        },
+        "total": 21,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 21
+      },
+      {
+        "combo": "CobaltDragoon 5-50E",
+        "label": "Cobalt Dragoon 5-50 Elevate",
+        "generation": "BX",
+        "parts": {
+          "blade": "CobaltDragoon",
+          "ratchet": "5-50",
+          "bit": "Elevate"
+        },
+        "total": 20,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 19
+      },
+      {
+        "combo": "SharkScale 3-60L",
+        "label": "Shark Scale 3-60 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Level"
+        },
+        "total": 20,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "WizardRod 1-60K",
+        "label": "Wizard Rod 1-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Kick"
+        },
+        "total": 20,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 19
+      },
+      {
+        "combo": "WizardRod 7-60H",
+        "label": "Wizard Rod 7-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "7-60",
+          "bit": "Hexa"
+        },
+        "total": 20,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "WizardRod 9-60LO",
+        "label": "Wizard Rod 9-60 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "9-60",
+          "bit": "Low Orb"
+        },
+        "total": 20,
+        "delta": null,
+        "share": 0.0018,
+        "deltaShare": null,
+        "events": 20
+      },
+      {
+        "combo": "SharkScale 1-50K",
+        "label": "Shark Scale 1-50 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-50",
+          "bit": "Kick"
+        },
+        "total": 19,
+        "delta": null,
+        "share": 0.0017,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "SiegSuperion 1-60K",
+        "label": "Sieg Superion 1-60 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "1-60",
+          "bit": "Kick"
+        },
+        "total": 19,
+        "delta": null,
+        "share": 0.0017,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "WizardRod 1-60B",
+        "label": "Wizard Rod 1-60 Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Ball"
+        },
+        "total": 19,
+        "delta": null,
+        "share": 0.0017,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "AeroPegasus 7-60L",
+        "label": "Aero Pegasus 7-60 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "7-60",
+          "bit": "Level"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "AeroPegasus 9-60R",
+        "label": "Aero Pegasus 9-60 Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "9-60",
+          "bit": "Rush"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "ClockMirage 4-55UN",
+        "label": "Clock Mirage 4-55 Under Needle",
+        "generation": "UX",
+        "parts": {
+          "blade": "ClockMirage",
+          "ratchet": "4-55",
+          "bit": "Under Needle"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "EmperorDelta PH9-60Nr",
+        "label": "Emperor Delta Peak Heavy 9-60 Narrow",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Emperor",
+          "blade": "Delta",
+          "overBlade": "Peak",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Narrow"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 16
+      },
+      {
+        "combo": "HellsNether H",
+        "label": "Hells Nether Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Hexa"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "PhoenixWing 1-60LR",
+        "label": "Phoenix Wing 1-60 Low Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "1-60",
+          "bit": "Low Rush"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "SharkScale 9-60LO",
+        "label": "Shark Scale 9-60 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "9-60",
+          "bit": "Low Orb"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "SiegSuperion 7-60H",
+        "label": "Sieg Superion 7-60 Hexa",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "7-60",
+          "bit": "Hexa"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "WizardRod 1-60LO",
+        "label": "Wizard Rod 1-60 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-60",
+          "bit": "Low Orb"
+        },
+        "total": 18,
+        "delta": null,
+        "share": 0.0016,
+        "deltaShare": null,
+        "events": 18
+      },
+      {
+        "combo": "CobaltDragoon 1-50E",
+        "label": "Cobalt Dragoon 1-50 Elevate",
+        "generation": "BX",
+        "parts": {
+          "blade": "CobaltDragoon",
+          "ratchet": "1-50",
+          "bit": "Elevate"
+        },
+        "total": 17,
+        "delta": null,
+        "share": 0.0015,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "CobaltDragoon 1-60E",
+        "label": "Cobalt Dragoon 1-60 Elevate",
+        "generation": "BX",
+        "parts": {
+          "blade": "CobaltDragoon",
+          "ratchet": "1-60",
+          "bit": "Elevate"
+        },
+        "total": 17,
+        "delta": null,
+        "share": 0.0015,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "GloryValkyrie Nr",
+        "label": "Glory Valkyrie Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Narrow"
+        },
+        "total": 17,
+        "delta": null,
+        "share": 0.0015,
+        "deltaShare": null,
+        "events": 16
+      },
+      {
+        "combo": "HellsNether R",
+        "label": "Hells Nether Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Rush"
+        },
+        "total": 17,
+        "delta": null,
+        "share": 0.0015,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "SharkScale 1-70K",
+        "label": "Shark Scale 1-70 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Kick"
+        },
+        "total": 17,
+        "delta": null,
+        "share": 0.0015,
+        "deltaShare": null,
+        "events": 17
+      },
+      {
+        "combo": "BulletGriffon U",
+        "label": "Bullet Griffon Unite",
+        "generation": "UX",
+        "parts": {
+          "blade": "BulletGriffon",
+          "bit": "Unite"
+        },
+        "total": 16,
+        "delta": null,
+        "share": 0.0014,
+        "deltaShare": null,
+        "events": 14
+      },
+      {
+        "combo": "NormalBlast H9-60K",
+        "label": "Normal Blast Heavy 9-60 Kick",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Normal",
+          "blade": "Blast",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 16,
+        "delta": null,
+        "share": 0.0014,
+        "deltaShare": null,
+        "events": 16
+      },
+      {
+        "combo": "ScorpioSpear 9-60FB",
+        "label": "Scorpio Spear 9-60 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "ScorpioSpear",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 16,
+        "delta": null,
+        "share": 0.0014,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "SharkScale 3-60LO",
+        "label": "Shark Scale 3-60 Low Orb",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "3-60",
+          "bit": "Low Orb"
+        },
+        "total": 16,
+        "delta": null,
+        "share": 0.0014,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "GloryValkyrie E",
+        "label": "Glory Valkyrie Elevate",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Elevate"
+        },
+        "total": 15,
+        "delta": null,
+        "share": 0.0013,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "KnightShield 9-60FB (Version 2.0)",
+        "label": "Knight Shield (Version 2.0) 9-60 Free Ball",
+        "generation": "BX",
+        "parts": {
+          "blade": "KnightShield (Version 2.0)",
+          "ratchet": "9-60",
+          "bit": "Free Ball"
+        },
+        "total": 15,
+        "delta": null,
+        "share": 0.0013,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "SharkScale 5-50LR",
+        "label": "Shark Scale 5-50 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "5-50",
+          "bit": "Low Rush"
+        },
+        "total": 15,
+        "delta": null,
+        "share": 0.0013,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "SiegSuperion 1-60R",
+        "label": "Sieg Superion 1-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "SiegSuperion",
+          "ratchet": "1-60",
+          "bit": "Rush"
+        },
+        "total": 15,
+        "delta": null,
+        "share": 0.0013,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "WizardRod 3-60B",
+        "label": "Wizard Rod 3-60 Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "3-60",
+          "bit": "Ball"
+        },
+        "total": 15,
+        "delta": null,
+        "share": 0.0013,
+        "deltaShare": null,
+        "events": 15
+      },
+      {
+        "combo": "SharkScale 1-60L",
+        "label": "Shark Scale 1-60 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-60",
+          "bit": "Level"
+        },
+        "total": 14,
+        "delta": null,
+        "share": 0.0012,
+        "deltaShare": null,
+        "events": 14
+      },
+      {
+        "combo": "SharkScale 1-70L",
+        "label": "Shark Scale 1-70 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Level"
+        },
+        "total": 14,
+        "delta": null,
+        "share": 0.0012,
+        "deltaShare": null,
+        "events": 14
+      },
+      {
+        "combo": "SharkScale 5-50K",
+        "label": "Shark Scale 5-50 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "5-50",
+          "bit": "Kick"
+        },
+        "total": 14,
+        "delta": null,
+        "share": 0.0012,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "WyvernHover 9-60LR",
+        "label": "Wyvern Hover 9-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "9-60",
+          "bit": "Low Rush"
+        },
+        "total": 14,
+        "delta": null,
+        "share": 0.0012,
+        "deltaShare": null,
+        "events": 14
+      },
+      {
+        "combo": "EmperorBlast H9-60LR",
+        "label": "Emperor Blast Heavy 9-60 Low Rush",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Emperor",
+          "blade": "Blast",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Low Rush"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "PhoenixWing 9-60R",
+        "label": "Phoenix Wing 9-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "9-60",
+          "bit": "Rush"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "SharkScale 1-70FB",
+        "label": "Shark Scale 1-70 Free Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Free Ball"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "SharkScale 5-60LR",
+        "label": "Shark Scale 5-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "5-60",
+          "bit": "Low Rush"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "SilverWolf 9-60H",
+        "label": "Silver Wolf 9-60 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "SilverWolf",
+          "ratchet": "9-60",
+          "bit": "Hexa"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 12
+      },
+      {
+        "combo": "SilverWolf 9-60Nr",
+        "label": "Silver Wolf 9-60 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SilverWolf",
+          "ratchet": "9-60",
+          "bit": "Narrow"
+        },
+        "total": 13,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 13
+      },
+      {
+        "combo": "DranStrike 5-50K",
+        "label": "Dran Strike 5-50 Kick",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "5-50",
+          "bit": "Kick"
+        },
+        "total": 12,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 12
+      },
+      {
+        "combo": "KnightShield 9-60Nr (Version 2.0)",
+        "label": "Knight Shield (Version 2.0) 9-60 Narrow",
+        "generation": "BX",
+        "parts": {
+          "blade": "KnightShield (Version 2.0)",
+          "ratchet": "9-60",
+          "bit": "Narrow"
+        },
+        "total": 12,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 12
+      },
+      {
+        "combo": "SharkScale 1-70Nr",
+        "label": "Shark Scale 1-70 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-70",
+          "bit": "Narrow"
+        },
+        "total": 12,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "WizardRod 1-50H",
+        "label": "Wizard Rod 1-50 Hexa",
+        "generation": "UX",
+        "parts": {
+          "blade": "WizardRod",
+          "ratchet": "1-50",
+          "bit": "Hexa"
+        },
+        "total": 12,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 12
+      },
+      {
+        "combo": "WyvernHover 3-60K",
+        "label": "Wyvern Hover 3-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "3-60",
+          "bit": "Kick"
+        },
+        "total": 12,
+        "delta": null,
+        "share": 0.0011,
+        "deltaShare": null,
+        "events": 12
+      },
+      {
+        "combo": "AeroPegasus 3-60K",
+        "label": "Aero Pegasus 3-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "3-60",
+          "bit": "Kick"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "AeroPegasus 7-60LR",
+        "label": "Aero Pegasus 7-60 Low Rush",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "7-60",
+          "bit": "Low Rush"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "BulletGriffon M",
+        "label": "Bullet Griffon Merge",
+        "generation": "UX",
+        "parts": {
+          "blade": "BulletGriffon",
+          "bit": "Merge"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "DranStrike 1-50LR",
+        "label": "Dran Strike 1-50 Low Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "1-50",
+          "bit": "Low Rush"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "DranStrike 3-60R",
+        "label": "Dran Strike 3-60 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "DranStrike",
+          "ratchet": "3-60",
+          "bit": "Rush"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "EmperorDelta PH9-60K",
+        "label": "Emperor Delta Peak Heavy 9-60 Kick",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Emperor",
+          "blade": "Delta",
+          "overBlade": "Peak",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "GolemRock 9-60W",
+        "label": "Golem Rock 9-60 Wedge",
+        "generation": "UX",
+        "parts": {
+          "blade": "GolemRock",
+          "ratchet": "9-60",
+          "bit": "Wedge"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "KnightShield 1-60FB (Version 2.0)",
+        "label": "Knight Shield (Version 2.0) 1-60 Free Ball",
+        "generation": "BX",
+        "parts": {
+          "blade": "KnightShield (Version 2.0)",
+          "ratchet": "1-60",
+          "bit": "Free Ball"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "PhoenixWing 7-60L",
+        "label": "Phoenix Wing 7-60 Level",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "7-60",
+          "bit": "Level"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "SharkScale 1-50Nr",
+        "label": "Shark Scale 1-50 Narrow",
+        "generation": "UX",
+        "parts": {
+          "blade": "SharkScale",
+          "ratchet": "1-50",
+          "bit": "Narrow"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "ValkyrieBlast H9-60R",
+        "label": "Valkyrie Blast Heavy 9-60 Rush",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Valkyrie",
+          "blade": "Blast",
+          "assistBlade": "Heavy",
+          "ratchet": "9-60",
+          "bit": "Rush"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "WyvernHover 1-50K",
+        "label": "Wyvern Hover 1-50 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "WyvernHover",
+          "ratchet": "1-50",
+          "bit": "Kick"
+        },
+        "total": 11,
+        "delta": null,
+        "share": 0.001,
+        "deltaShare": null,
+        "events": 11
+      },
+      {
+        "combo": "AeroPegasus 7-60K",
+        "label": "Aero Pegasus 7-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "7-60",
+          "bit": "Kick"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "AeroPegasus 9-60K",
+        "label": "Aero Pegasus 9-60 Kick",
+        "generation": "UX",
+        "parts": {
+          "blade": "AeroPegasus",
+          "ratchet": "9-60",
+          "bit": "Kick"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "GloryValkyrie J",
+        "label": "Glory Valkyrie Jolt",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Jolt"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "GloryValkyrie T",
+        "label": "Glory Valkyrie Taper",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Taper"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "GloryValkyrie W",
+        "label": "Glory Valkyrie Wedge",
+        "generation": "UX",
+        "parts": {
+          "blade": "GloryValkyrie",
+          "bit": "Wedge"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "HellsNether WB",
+        "label": "Hells Nether Wall Ball",
+        "generation": "UX",
+        "parts": {
+          "blade": "HellsNether",
+          "bit": "Wall Ball"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "MeteorDragoon 5-60L",
+        "label": "Meteor Dragoon 5-60 Level",
+        "generation": "UX",
+        "parts": {
+          "blade": "MeteorDragoon",
+          "ratchet": "5-60",
+          "bit": "Level"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "NormalBlast H3-60K",
+        "label": "Normal Blast Heavy 3-60 Kick",
+        "generation": "CX",
+        "parts": {
+          "lockChip": "Normal",
+          "blade": "Blast",
+          "assistBlade": "Heavy",
+          "ratchet": "3-60",
+          "bit": "Kick"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      },
+      {
+        "combo": "PhoenixWing 1-50R",
+        "label": "Phoenix Wing 1-50 Rush",
+        "generation": "BX",
+        "parts": {
+          "blade": "PhoenixWing",
+          "ratchet": "1-50",
+          "bit": "Rush"
+        },
+        "total": 10,
+        "delta": null,
+        "share": 0.0009,
+        "deltaShare": null,
+        "events": 10
+      }
+    ],
+    "risers": [],
+    "parts": {
+      "blade": [
+        {
+          "partType": "blade",
+          "name": "Shark Scale",
+          "total": 2465,
+          "delta": null,
+          "share": 0.2158
+        },
+        {
+          "partType": "blade",
+          "name": "Wizard Rod",
+          "total": 2242,
+          "delta": null,
+          "share": 0.1962
+        },
+        {
+          "partType": "blade",
+          "name": "Aero Pegasus",
+          "total": 999,
+          "delta": null,
+          "share": 0.0874
+        },
+        {
+          "partType": "blade",
+          "name": "Glory Valkyrie",
+          "total": 599,
+          "delta": null,
+          "share": 0.0524
+        },
+        {
+          "partType": "blade",
+          "name": "Cobalt Dragoon",
+          "total": 571,
+          "delta": null,
+          "share": 0.05
+        },
+        {
+          "partType": "blade",
+          "name": "Wyvern Hover",
+          "total": 456,
+          "delta": null,
+          "share": 0.0399
+        },
+        {
+          "partType": "blade",
+          "name": "Meteor Dragoon",
+          "total": 427,
+          "delta": null,
+          "share": 0.0374
+        },
+        {
+          "partType": "blade",
+          "name": "Silver Wolf",
+          "total": 381,
+          "delta": null,
+          "share": 0.0333
+        },
+        {
+          "partType": "blade",
+          "name": "Phoenix Wing",
+          "total": 325,
+          "delta": null,
+          "share": 0.0284
+        },
+        {
+          "partType": "blade",
+          "name": "Blast",
+          "total": 322,
+          "delta": null,
+          "share": 0.0282
+        },
+        {
+          "partType": "blade",
+          "name": "Sieg Superion",
+          "total": 306,
+          "delta": null,
+          "share": 0.0268
+        },
+        {
+          "partType": "blade",
+          "name": "Dran Strike",
+          "total": 260,
+          "delta": null,
+          "share": 0.0228
+        },
+        {
+          "partType": "blade",
+          "name": "Hells Nether",
+          "total": 232,
+          "delta": null,
+          "share": 0.0203
+        },
+        {
+          "partType": "blade",
+          "name": "Bullet Griffon",
+          "total": 171,
+          "delta": null,
+          "share": 0.015
+        },
+        {
+          "partType": "blade",
+          "name": "Golem Rock",
+          "total": 159,
+          "delta": null,
+          "share": 0.0139
+        },
+        {
+          "partType": "blade",
+          "name": "Delta",
+          "total": 106,
+          "delta": null,
+          "share": 0.0093
+        },
+        {
+          "partType": "blade",
+          "name": "Clock Mirage",
+          "total": 103,
+          "delta": null,
+          "share": 0.009
+        },
+        {
+          "partType": "blade",
+          "name": "Mummy Curse",
+          "total": 86,
+          "delta": null,
+          "share": 0.0075
+        },
+        {
+          "partType": "blade",
+          "name": "Tyranno Beat",
+          "total": 78,
+          "delta": null,
+          "share": 0.0068
+        },
+        {
+          "partType": "blade",
+          "name": "Knight Shield (Version 2.0)",
+          "total": 75,
+          "delta": null,
+          "share": 0.0066
+        },
+        {
+          "partType": "blade",
+          "name": "Bison Valor",
+          "total": 73,
+          "delta": null,
+          "share": 0.0064
+        },
+        {
+          "partType": "blade",
+          "name": "Knight Mail",
+          "total": 57,
+          "delta": null,
+          "share": 0.005
+        },
+        {
+          "partType": "blade",
+          "name": "Scorpio Spear",
+          "total": 56,
+          "delta": null,
+          "share": 0.0049
+        },
+        {
+          "partType": "blade",
+          "name": "Blitz",
+          "total": 55,
+          "delta": null,
+          "share": 0.0048
+        },
+        {
+          "partType": "blade",
+          "name": "Heavens Ring",
+          "total": 50,
+          "delta": null,
+          "share": 0.0044
+        },
+        {
+          "partType": "blade",
+          "name": "Orochi Cluster",
+          "total": 47,
+          "delta": null,
+          "share": 0.0041
+        },
+        {
+          "partType": "blade",
+          "name": "Luster Dragoon",
+          "total": 39,
+          "delta": null,
+          "share": 0.0034
+        },
+        {
+          "partType": "blade",
+          "name": "Shark Edge",
+          "total": 39,
+          "delta": null,
+          "share": 0.0034
+        },
+        {
+          "partType": "blade",
+          "name": "Impact Drake",
+          "total": 36,
+          "delta": null,
+          "share": 0.0032
+        },
+        {
+          "partType": "blade",
+          "name": "Samurai Calibur",
+          "total": 29,
+          "delta": null,
+          "share": 0.0025
+        }
+      ],
+      "ratchet": [
+        {
+          "partType": "ratchet",
+          "name": "1-60",
+          "total": 2804,
+          "delta": null,
+          "share": 0.2454
+        },
+        {
+          "partType": "ratchet",
+          "name": "9-60",
+          "total": 2151,
+          "delta": null,
+          "share": 0.1883
+        },
+        {
+          "partType": "ratchet",
+          "name": "3-60",
+          "total": 1257,
+          "delta": null,
+          "share": 0.11
+        },
+        {
+          "partType": "ratchet",
+          "name": "7-60",
+          "total": 829,
+          "delta": null,
+          "share": 0.0726
+        },
+        {
+          "partType": "ratchet",
+          "name": "1-50",
+          "total": 780,
+          "delta": null,
+          "share": 0.0683
+        },
+        {
+          "partType": "ratchet",
+          "name": "1-70",
+          "total": 768,
+          "delta": null,
+          "share": 0.0672
+        },
+        {
+          "partType": "ratchet",
+          "name": "5-60",
+          "total": 349,
+          "delta": null,
+          "share": 0.0305
+        },
+        {
+          "partType": "ratchet",
+          "name": "7-70",
+          "total": 228,
+          "delta": null,
+          "share": 0.02
+        },
+        {
+          "partType": "ratchet",
+          "name": "9-70",
+          "total": 167,
+          "delta": null,
+          "share": 0.0146
+        },
+        {
+          "partType": "ratchet",
+          "name": "6-60",
+          "total": 164,
+          "delta": null,
+          "share": 0.0144
+        },
+        {
+          "partType": "ratchet",
+          "name": "5-50",
+          "total": 135,
+          "delta": null,
+          "share": 0.0118
+        },
+        {
+          "partType": "ratchet",
+          "name": "4-50",
+          "total": 121,
+          "delta": null,
+          "share": 0.0106
+        },
+        {
+          "partType": "ratchet",
+          "name": "3-70",
+          "total": 77,
+          "delta": null,
+          "share": 0.0067
+        },
+        {
+          "partType": "ratchet",
+          "name": "4-55",
+          "total": 65,
+          "delta": null,
+          "share": 0.0057
+        },
+        {
+          "partType": "ratchet",
+          "name": "1-80",
+          "total": 64,
+          "delta": null,
+          "share": 0.0056
+        },
+        {
+          "partType": "ratchet",
+          "name": "7-55",
+          "total": 47,
+          "delta": null,
+          "share": 0.0041
+        },
+        {
+          "partType": "ratchet",
+          "name": "8-70",
+          "total": 31,
+          "delta": null,
+          "share": 0.0027
+        },
+        {
+          "partType": "ratchet",
+          "name": "6-70",
+          "total": 26,
+          "delta": null,
+          "share": 0.0023
+        },
+        {
+          "partType": "ratchet",
+          "name": "9-80",
+          "total": 23,
+          "delta": null,
+          "share": 0.002
+        },
+        {
+          "partType": "ratchet",
+          "name": "0-70",
+          "total": 21,
+          "delta": null,
+          "share": 0.0018
+        },
+        {
+          "partType": "ratchet",
+          "name": "5-70",
+          "total": 21,
+          "delta": null,
+          "share": 0.0018
+        },
+        {
+          "partType": "ratchet",
+          "name": "4-60",
+          "total": 19,
+          "delta": null,
+          "share": 0.0017
+        },
+        {
+          "partType": "ratchet",
+          "name": "3-80",
+          "total": 18,
+          "delta": null,
+          "share": 0.0016
+        },
+        {
+          "partType": "ratchet",
+          "name": "5-80",
+          "total": 18,
+          "delta": null,
+          "share": 0.0016
+        },
+        {
+          "partType": "ratchet",
+          "name": "9-65",
+          "total": 17,
+          "delta": null,
+          "share": 0.0015
+        },
+        {
+          "partType": "ratchet",
+          "name": "0-60",
+          "total": 13,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "ratchet",
+          "name": "3-85",
+          "total": 13,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "ratchet",
+          "name": "M-85",
+          "total": 13,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "ratchet",
+          "name": "7-80",
+          "total": 12,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "ratchet",
+          "name": "2-60",
+          "total": 11,
+          "delta": null,
+          "share": 0.001
+        }
+      ],
+      "bit": [
+        {
+          "partType": "bit",
+          "name": "Hexa",
+          "total": 1805,
+          "delta": null,
+          "share": 0.158
+        },
+        {
+          "partType": "bit",
+          "name": "Rush",
+          "total": 1590,
+          "delta": null,
+          "share": 0.1392
+        },
+        {
+          "partType": "bit",
+          "name": "Low Rush",
+          "total": 1540,
+          "delta": null,
+          "share": 0.1348
+        },
+        {
+          "partType": "bit",
+          "name": "Free Ball",
+          "total": 1356,
+          "delta": null,
+          "share": 0.1187
+        },
+        {
+          "partType": "bit",
+          "name": "Kick",
+          "total": 1205,
+          "delta": null,
+          "share": 0.1055
+        },
+        {
+          "partType": "bit",
+          "name": "Narrow",
+          "total": 737,
+          "delta": null,
+          "share": 0.0645
+        },
+        {
+          "partType": "bit",
+          "name": "Level",
+          "total": 694,
+          "delta": null,
+          "share": 0.0607
+        },
+        {
+          "partType": "bit",
+          "name": "Elevate",
+          "total": 681,
+          "delta": null,
+          "share": 0.0596
+        },
+        {
+          "partType": "bit",
+          "name": "Jolt",
+          "total": 284,
+          "delta": null,
+          "share": 0.0249
+        },
+        {
+          "partType": "bit",
+          "name": "Low Orb",
+          "total": 261,
+          "delta": null,
+          "share": 0.0228
+        },
+        {
+          "partType": "bit",
+          "name": "Ball",
+          "total": 177,
+          "delta": null,
+          "share": 0.0155
+        },
+        {
+          "partType": "bit",
+          "name": "Wedge",
+          "total": 120,
+          "delta": null,
+          "share": 0.0105
+        },
+        {
+          "partType": "bit",
+          "name": "Taper",
+          "total": 117,
+          "delta": null,
+          "share": 0.0102
+        },
+        {
+          "partType": "bit",
+          "name": "Point",
+          "total": 110,
+          "delta": null,
+          "share": 0.0096
+        },
+        {
+          "partType": "bit",
+          "name": "Rubber Accel",
+          "total": 78,
+          "delta": null,
+          "share": 0.0068
+        },
+        {
+          "partType": "bit",
+          "name": "Unite",
+          "total": 59,
+          "delta": null,
+          "share": 0.0052
+        },
+        {
+          "partType": "bit",
+          "name": "Low Point",
+          "total": 58,
+          "delta": null,
+          "share": 0.0051
+        },
+        {
+          "partType": "bit",
+          "name": "Under Needle",
+          "total": 55,
+          "delta": null,
+          "share": 0.0048
+        },
+        {
+          "partType": "bit",
+          "name": "Wall Ball",
+          "total": 46,
+          "delta": null,
+          "share": 0.004
+        },
+        {
+          "partType": "bit",
+          "name": "Free Flat",
+          "total": 44,
+          "delta": null,
+          "share": 0.0039
+        },
+        {
+          "partType": "bit",
+          "name": "Low Flat",
+          "total": 43,
+          "delta": null,
+          "share": 0.0038
+        },
+        {
+          "partType": "bit",
+          "name": "Orb",
+          "total": 37,
+          "delta": null,
+          "share": 0.0032
+        },
+        {
+          "partType": "bit",
+          "name": "Yielding",
+          "total": 25,
+          "delta": null,
+          "share": 0.0022
+        },
+        {
+          "partType": "bit",
+          "name": "Flat",
+          "total": 23,
+          "delta": null,
+          "share": 0.002
+        },
+        {
+          "partType": "bit",
+          "name": "Dot",
+          "total": 18,
+          "delta": null,
+          "share": 0.0016
+        },
+        {
+          "partType": "bit",
+          "name": "Bound Spike",
+          "total": 17,
+          "delta": null,
+          "share": 0.0015
+        },
+        {
+          "partType": "bit",
+          "name": "Merge",
+          "total": 17,
+          "delta": null,
+          "share": 0.0015
+        },
+        {
+          "partType": "bit",
+          "name": "Quake",
+          "total": 17,
+          "delta": null,
+          "share": 0.0015
+        },
+        {
+          "partType": "bit",
+          "name": "Metal Taper",
+          "total": 16,
+          "delta": null,
+          "share": 0.0014
+        },
+        {
+          "partType": "bit",
+          "name": "Disk Ball",
+          "total": 15,
+          "delta": null,
+          "share": 0.0013
+        }
+      ],
+      "lockChip": [
+        {
+          "partType": "lockChip",
+          "name": "Normal",
+          "total": 324,
+          "delta": null,
+          "share": 0.0284
+        },
+        {
+          "partType": "lockChip",
+          "name": "Emperor",
+          "total": 264,
+          "delta": null,
+          "share": 0.0231
+        },
+        {
+          "partType": "lockChip",
+          "name": "Valkyrie",
+          "total": 54,
+          "delta": null,
+          "share": 0.0047
+        }
+      ],
+      "overBlade": [
+        {
+          "partType": "overBlade",
+          "name": "Peak",
+          "total": 97,
+          "delta": null,
+          "share": 0.0085
+        },
+        {
+          "partType": "overBlade",
+          "name": "Break",
+          "total": 51,
+          "delta": null,
+          "share": 0.0045
+        },
+        {
+          "partType": "overBlade",
+          "name": "Flow",
+          "total": 40,
+          "delta": null,
+          "share": 0.0035
+        },
+        {
+          "partType": "overBlade",
+          "name": "Tough",
+          "total": 22,
+          "delta": null,
+          "share": 0.0019
+        },
+        {
+          "partType": "overBlade",
+          "name": "Outer",
+          "total": 15,
+          "delta": null,
+          "share": 0.0013
+        },
+        {
+          "partType": "overBlade",
+          "name": "Guard",
+          "total": 14,
+          "delta": null,
+          "share": 0.0012
+        },
+        {
+          "partType": "overBlade",
+          "name": "Weight",
+          "total": 3,
+          "delta": null,
+          "share": 0.0003
+        }
+      ],
+      "assistBlade": [
+        {
+          "partType": "assistBlade",
+          "name": "Heavy",
+          "total": 455,
+          "delta": null,
+          "share": 0.0398
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Wheel",
+          "total": 83,
+          "delta": null,
+          "share": 0.0073
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Jaggy",
+          "total": 17,
+          "delta": null,
+          "share": 0.0015
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Free",
+          "total": 14,
+          "delta": null,
+          "share": 0.0012
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Knuckle",
+          "total": 13,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Assault",
+          "total": 12,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Slash",
+          "total": 12,
+          "delta": null,
+          "share": 0.0011
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Dual",
+          "total": 6,
+          "delta": null,
+          "share": 0.0005
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Turn",
+          "total": 6,
+          "delta": null,
+          "share": 0.0005
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Erase",
+          "total": 4,
+          "delta": null,
+          "share": 0.0004
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Massive",
+          "total": 4,
+          "delta": null,
+          "share": 0.0004
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Bumper",
+          "total": 3,
+          "delta": null,
+          "share": 0.0003
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Round",
+          "total": 3,
+          "delta": null,
+          "share": 0.0003
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Zillion",
+          "total": 3,
+          "delta": null,
+          "share": 0.0003
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Charge",
+          "total": 2,
+          "delta": null,
+          "share": 0.0002
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Gravity",
+          "total": 2,
+          "delta": null,
+          "share": 0.0002
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Quell",
+          "total": 2,
+          "delta": null,
+          "share": 0.0002
+        },
+        {
+          "partType": "assistBlade",
+          "name": "Vertical",
+          "total": 1,
+          "delta": null,
+          "share": 0.0001
+        }
+      ]
+    }
+  },
   "asOf": "2026-12-10",
   "demo": true,
   "scoring": {

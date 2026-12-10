@@ -17,7 +17,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "catalog:images": "tsx src/catalog/sync-images.ts",
-    "ingest:wbo-thread": "tsx src/ingest/wbo-thread.ts"
+    "ingest:wbo-thread": "tsx src/ingest/wbo-thread.ts",
+    "ingest:wbo-usage": "tsx src/ingest/wbo-usage.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

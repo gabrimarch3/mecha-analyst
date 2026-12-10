@@ -18,6 +18,7 @@ import { Catalog } from "./catalog";
 import { readStoredPosts } from "../ingest/wbo-thread-core";
 import { ingestDir, listRawFiles } from "./ingest";
 import { SCORING_FORMULA } from "./scoring";
+import { buildUsageReport, loadUsageSnapshots } from "./usage";
 
 export interface BuildOptions {
   rawDir?: string;
@@ -53,6 +54,7 @@ export const METHODOLOGY = [
   `Punteggio pesato: ${SCORING_FORMULA}. I tornei più grandi pesano di più.`,
   "Le finestre (30/60/90 giorni) terminano alla data dello snapshot; il delta confronta con la finestra precedente di pari durata.",
   "Per i tornei presi dal megathread WBO il numero di giocatori, se non scritto nel post, è sconosciuto (0): pesano il minimo e sono esclusi dai filtri \"giocatori minimi\". Lo stadio non è indicato.",
+  "Classifica WBO Leagues: totali di sempre degli utilizzi a podio pubblicati dalla WBO, salvati a mano dal browser una volta a settimana. Il trend è la differenza tra due salvataggi consecutivi.",
   "Le righe che non riusciamo a interpretare con certezza non vengono indovinate: finiscono in data/review/unmatched.json e vanno risolte aggiungendo alias in data/catalog/aliases.json.",
 ];
 
@@ -85,6 +87,7 @@ export function buildData(opts: BuildOptions = {}): BuildResult {
     [...catalog.blades.values()].map((b) => [b.name, b.generation]),
   );
   const aggregates = buildAggregates(dataset, bladeGen, demo);
+  aggregates.wboUsage = buildUsageReport(loadUsageSnapshots(join(rawDir, "wbo-usage")), asOf);
 
   const unmatchedByReason: QualityReport["unmatchedByReason"] = {};
   for (const u of ing.unmatched) unmatchedByReason[u.reason] = (unmatchedByReason[u.reason] ?? 0) + 1;
@@ -95,7 +98,11 @@ export function buildData(opts: BuildOptions = {}): BuildResult {
     demo,
     rawDir: sourceDir,
     generatedAt,
-    rawFiles: ing.wboPosts ? [...ing.rawFiles, `wbo-thread/ (${ing.wboPosts} post)`] : ing.rawFiles,
+    rawFiles: [
+      ...ing.rawFiles,
+      ...(ing.wboPosts ? [`wbo-thread/ (${ing.wboPosts} post)`] : []),
+      ...(aggregates.wboUsage ? aggregates.wboUsage.snapshots.map((d) => `wbo-usage/${d}.json`) : []),
+    ],
     tournamentsIncluded: dataset.tournaments.map((t) => {
       const es = dataset.entries.filter((e) => e.tournamentId === t.tournamentId);
       return { tournamentId: t.tournamentId, name: t.name, date: t.date, entries: es.length, combos: es.reduce((n, e) => n + e.combos.length, 0), sourceUrl: t.sourceUrl };
@@ -129,6 +136,10 @@ export function buildData(opts: BuildOptions = {}): BuildResult {
   index.latest = index.snapshots[0]?.asOf ?? null;
   writeJson(indexPath, index);
 
+  if (aggregates.wboUsage) {
+    const u = aggregates.wboUsage;
+    log(`📊 WBO Leagues: snapshot ${u.latest.capturedOn}, ${u.latest.totals.usages} utilizzi${u.previous ? `, +${u.newUsages} dal ${u.previous.capturedOn}` : " (primo snapshot: il trend parte dal prossimo)"}.`);
+  }
   log(`✅ Snapshot ${asOf}${demo ? " (DEMO)" : ""}: ${quality.totals.tournaments} tornei, ${quality.totals.entries} entry a podio, ${quality.totals.combos} combo, ${quality.totals.unmatched} da revisionare.`);
   return { asOf, demo, dataset, aggregates, quality, unmatched: ing.unmatched, outDir };
 }
